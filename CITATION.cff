@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this 8 GB CellGemma loader or open perturbation dataset in your research, please cite it as below."
 title: "CellGemma on 8 GB Consumer GPUs + Open Cancer Immunotherapy Perturbation Screen"
-version: 1.2.0
+version: 1.3.0
 doi: 10.5281/zenodo.24736448
 date-released: 2026-12-01
 license: Apache-2.0
@@ -16,14 +16,17 @@ keywords:
   - Gemma 4
   - single-cell transcriptomics
   - perturbation prediction
+  - CRISPRi
   - cancer immunotherapy
   - Panobinostat
+  - HDAC6
   - 4-bit quantization
   - low-VRAM inference
 abstract: >-
   Open-source zero-mmap streaming 4-bit NF4 loader with bit-exact FileSeek Per-Layer
   Embeddings enabling Google DeepMind's google/cellgemma-e4b to run on 8 GB consumer GPUs
-  (3.50 GB base / 5.60 GB peak VRAM), accompanied by a reproducible 55-prediction cancer
-  immunotherapy virtual drug screen across immune-cold Tahoe-100M tumor cells (including
-  n=10 paired Panobinostat vs Ruxolitinib statistical validation, combinatorial epistasis,
-  IFN-gamma priming, and 100x dose-response / Vorinostat potency analysis).
+  (3.50 GB base / 5.60 GB peak VRAM), benchmark-verified 10/10 against native 16-bit
+  bfloat16 on NVIDIA L4 (15.4 GB VRAM). Accompanied by a reproducible 117-prediction
+  dual-GPU cancer immunotherapy study across immune-cold Tahoe-100M tumor cells and K562
+  CRISPRi knockdowns (n=10 paired validation, combinatorial epistasis, IFN-gamma priming,
+  100x dose-response, and chemical + genetic HDAC isoform causal dissection).
