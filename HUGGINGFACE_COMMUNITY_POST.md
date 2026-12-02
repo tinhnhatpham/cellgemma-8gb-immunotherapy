@@ -2,7 +2,8 @@
 
 Hi everyone! Sharing an open-source Apache 2.0 loader and reproducible benchmark for anyone trying to run **`google/cellgemma-e4b`** locally without a 24 GB+ GPU:
 
-**GitHub Repo (code, JSON data, charts):** https://github.com/tinhnhatpham/cellgemma-8gb-immunotherapy
+**GitHub Repo (code, JSON data, charts):** https://github.com/tinhnhatpham/cellgemma-8gb-immunotherapy  
+**Zenodo Permanent DOI:** https://doi.org/10.5281/zenodo.24736448
 
 ### 1. How it fits in 3.5 GB Base / 5.6 GB Peak VRAM (zero `os error 1455` on Windows)
 - `model.embed_tokens_per_layer.weight` is **6.07 GB** (`282,240 × 10,752` BF16). On 16 GB RAM Windows machines, mapping all 3 `.safetensors` shards simultaneously triggers `OSError: os error 1455` / `MemoryError`, and casting Gemma 4 to `float16` overflows logits to `NaN`.

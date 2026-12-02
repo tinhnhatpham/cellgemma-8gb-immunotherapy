@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this 8 GB CellGemma loader or open perturbation dataset in your research, please cite it as below."
 title: "CellGemma on 8 GB Consumer GPUs + Open Cancer Immunotherapy Perturbation Screen"
 version: 1.1.2
+doi: 10.5281/zenodo.24736448
 date-released: 2026-12-01
 license: Apache-2.0
 repository-code: "https://github.com/tinhnhatpham/cellgemma-8gb-immunotherapy"

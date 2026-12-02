@@ -1,5 +1,6 @@
 # CellGemma on 8 GB Consumer GPUs + Open Cancer Immunotherapy Screen
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24736448.svg)](https://doi.org/10.5281/zenodo.24736448)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Model](https://img.shields.io/badge/Model-google%2Fcellgemma--e4b-orange)](https://huggingface.co/google/cellgemma-e4b)
 [![Hardware](https://img.shields.io/badge/Tested_GPU-RTX_2080_8GB_VRAM-green)](#running-cellgemma-on-8-gb-vram)
