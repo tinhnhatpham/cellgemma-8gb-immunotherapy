@@ -17,5 +17,6 @@ As a biological validation of the 4-bit + FileSeek pipeline on the 10 lowest-MHC
   - **`CALR` (Calreticulin):** **9/10 cells** (`+0.130` vs `+0.047`, `p = 1.27e-04`, `d = +2.02`); **10/10** on `HSP90B1`, `HSPA5`, `H1-0` (Reactome `R-HSA-381183`, *ATF6 activates chaperone genes*, `FDR = 3.34e-06`).
 - **Combinatorial Epistasis (`Panobinostat + Trametinib`, `n = 3`):** Simultaneous co-dosing cut cell-to-cell variance in half (`SD 8.0` vs `18.9`) and boosted `HSP90AA1`/`HSP90B1`, while Panobinostat epistatically masked Trametinib's acute `JAK1`/`B2M` shift — suggesting sequential rather than simultaneous dosing as a testable hypothesis.
 - **`IFNG` Primed Context (`n = 3`):** `IFNG + Panobinostat` scored highest overall (`+0.0681 ± 0.0094`), while `IFNG + Silmitasertib` selectively tripled `B2M` (`+0.06 → +0.18`) on Cell `#94`.
+- **Dose-Response & HDAC Class Check (`n = 3`, 55 total predictions):** Panobinostat shows a clean pharmacological threshold and plateau (`0.05 uM`: `+0.011` → **`0.5 uM` peak: `+0.060`** → `5.0 uM` plateau: `+0.049`), while weaker FDA-approved HDACi **Vorinostat** rises monotonically from `0.5 uM` (`-0.001`) to `5.0 uM` (`+0.014`, 3/3 cells), matching their real-world ~10–30× potency difference!
 
 *(Research-only computational hypotheses; feedback from computational & wet-lab biologists very welcome!)*

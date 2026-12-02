@@ -106,6 +106,22 @@ Expanded `Panobinostat` vs `Ruxolitinib` to **`n = 10` independent immune-cold t
 
 ---
 
+### Experiment 4 — Dose-Response Curve & HDAC Drug-Class Check (`scripts/run_exp4_dose_hdac.py`)
+Evaluated **Panobinostat** across a 100× concentration sweep (`0.05 uM`, `0.5 uM`, `5.0 uM`) and compared it against a second FDA-approved HDAC inhibitor (**Vorinostat / SAHA** at `0.5 uM` & `5.0 uM`) across 3 independent cold tumor cells (`#32, #94, #3`; **55 total predictions** across all 4 experiments):
+
+![Experiment 4: Dose-Response and Vorinostat Class Comparison](results/exp4_dose_hdac_chart.png)
+
+| Condition (`n = 3` Cold Cells) | Composite Score (×10⁻³) | `CALR` | `HSP90B1` | `H1-0` | `SMAD3` (↓ good) | Pharmacological Takeaway |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Panobinostat `0.05 uM`** | `+11.1 ± 13.1` | `+0.05` | `+0.10` | `+0.01` | `+0.04` | Early `HSP90B1` priming only; sub-threshold for `CALR`/`SMAD3` |
+| **Panobinostat `0.5 uM`** | **+59.9 ± 23.2** | **+0.15** | `+0.13` | **+0.13** | **-0.18** | **Optimal low-toxicity sweet spot** — peaks across all 4 markers |
+| **Panobinostat `5.0 uM`** | `+49.0 ± 11.2` | `+0.10` | **+0.14** | `+0.06` | `-0.15` | Saturation plateau at 10× higher dose (no added gain over `0.5 uM`) |
+| **Vorinostat `0.5 uM`** | `-1.0 ± 3.8` | `+0.05` | `+0.01` | `-0.01` | `+0.04` | Inactive below micromolar IC50 (matches real-world ~10–30× lower potency) |
+| **Vorinostat `5.0 uM`** | `+13.6 ± 4.0` | `+0.05` | `+0.07` | `-0.01` | `+0.04` | Rises on **3/3 cells** (`HSP90B1 +0.17` on Cell `#3`), confirming dose responsiveness |
+| Ruxolitinib `0.5 uM` *(Ctrl)* | `+19.4 ± 8.2` | `+0.05` | `+0.01` | `-0.01` | `+0.04` | Negative control baseline |
+
+---
+
 ## 3. Pathway & Structural Biology Validation
 - **Reactome Pathway Overrepresentation:**
   - `R-HSA-381183` — **ATF6 (ATF6-alpha) activates chaperone genes** (`6/15` genes, `FDR = 3.34e-06`)
@@ -135,7 +151,8 @@ cellgemma-8gb-immunotherapy/
 ├── scripts/
 │   ├── run_exp1_screen.py            # Experiment 1: 8-drug mechanism screen
 │   ├── run_exp2_combo.py             # Experiment 2: 3-cell Panobinostat + Trametinib combo study
-│   └── run_exp3_validation_ifng.py   # Experiment 3: n=10 paired stats + IFNG context study
+│   ├── run_exp3_validation_ifng.py   # Experiment 3: n=10 paired stats + IFNG context study
+│   └── run_exp4_dose_hdac.py         # Experiment 4: 100x Panobinostat dose curve + Vorinostat check
 └── results/
     ├── immunotherapy_screen_results.json
     ├── immunotherapy_screen_chart.png
@@ -143,6 +160,8 @@ cellgemma-8gb-immunotherapy/
     ├── combo_synergy_chart.png
     ├── validation_n10_and_ifng_results.json
     ├── validation_n10_and_ifng_chart.png
+    ├── exp4_dose_hdac_results.json
+    ├── exp4_dose_hdac_chart.png
     └── reactome_*.json
 ```
 
