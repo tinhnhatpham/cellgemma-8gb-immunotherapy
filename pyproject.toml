@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cellgemma-8gb"
+version = "1.5.0"
+description = "Run Google DeepMind's google/cellgemma-e4b on 8 GB consumer GPUs (3.5 GB base VRAM, zero-mmap 4-bit NF4 + bit-exact FileSeek PLE)"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Tinh Nhat Pham" }
+]
+keywords = [
+    "cellgemma",
+    "gemma4",
+    "single-cell",
+    "perturbation-prediction",
+    "bioinformatics",
+    "quantization",
+    "low-vram",
+]
+dependencies = [
+    "transformers>=5.18.0",
+    "bitsandbytes>=0.45.0",
+    "accelerate>=1.0.0",
+    "safetensors>=0.4.0",
+    "huggingface_hub>=0.25.0",
+    "numpy>=1.26.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/tinhnhatpham/cellgemma-8gb-immunotherapy"
+Repository = "https://github.com/tinhnhatpham/cellgemma-8gb-immunotherapy"
+DOI = "https://doi.org/10.5281/zenodo.24736448"
+
+[project.scripts]
+cellgemma-8gb = "cellgemma_8gb:main"
+
+[tool.setuptools]
+py-modules = ["cellgemma_8gb"]

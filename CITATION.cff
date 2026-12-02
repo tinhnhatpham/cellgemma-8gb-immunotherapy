@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this 8 GB CellGemma loader or open perturbation dataset in your research, please cite it as below."
 title: "CellGemma on 8 GB Consumer GPUs + Open Cancer Immunotherapy Perturbation Screen"
-version: 1.4.0
+version: 1.5.0
 doi: 10.5281/zenodo.24736448
 date-released: 2026-12-02
 license: Apache-2.0
@@ -17,17 +17,18 @@ keywords:
   - single-cell transcriptomics
   - perturbation prediction
   - SMILES grounding
+  - activity cliffs
   - CRISPRi
   - cancer immunotherapy
-  - Panobinostat
   - 4-bit quantization
   - low-VRAM inference
 abstract: >-
-  Open-source zero-mmap streaming 4-bit NF4 loader with bit-exact FileSeek Per-Layer
-  Embeddings enabling Google DeepMind's google/cellgemma-e4b to run on 8 GB consumer GPUs
-  (3.50 GB base / 5.60 GB peak VRAM), benchmark-verified against native 16-bit bfloat16
-  on NVIDIA L4 across both chemical (tahoe, 10/10 paired wins) and genetic CRISPRi
-  (k562, r=0.967, MAE=0.0089) decoders. Includes the first independent Name-vs-SMILES
-  and Zero-Dose causal audit of google/cellgemma-e4b (proving 100% SMILES grounding with
-  zero drug-name shortcut, while identifying 0.0 uM zero-dose leakage) across 156 total
-  reproducible predictions.
+  Pip-installable zero-mmap streaming 4-bit NF4 loader with bit-exact FileSeek Per-Layer
+  Embeddings (`cellgemma-8gb`) enabling Google DeepMind's google/cellgemma-e4b to run on
+  8 GB consumer GPUs (3.50 GB base / 5.60 GB peak VRAM) across all 13 official decoders,
+  benchmark-verified against native 16-bit bfloat16 on NVIDIA L4 across chemical (tahoe,
+  10/10 paired wins) and genetic CRISPRi (k562, r=0.967, MAE=0.0089) decoders. Includes
+  the first independent mechanistic chemical-grounding audit of google/cellgemma-e4b
+  across 168 predictions, showing 100% SMILES grounding with zero drug-name shortcut,
+  0.0 uM zero-dose leakage, complete false negatives on non-canonical SMILES of identical
+  molecules, and activity-cliff false positives on 1-atom zinc-warhead-killed decoys.

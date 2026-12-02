@@ -27,6 +27,7 @@ import json
 import math
 import os
 import struct
+import sys
 import time
 from pathlib import Path
 
@@ -341,54 +342,149 @@ def reconstruct_expression(
     return up, down, pred_expr, pred_lfc
 
 
+OFFICIAL_DECODERS = (
+    "dong",
+    "emeraldbay",
+    "hepg2",
+    "jurkat",
+    "k562",
+    "l1000",
+    "norman",
+    "parse",
+    "rpe1",
+    "sciplex",
+    "tahoe",
+    "tisch",
+    "vcc",
+)
+
+
 def main():
-    ap = argparse.ArgumentParser(description="Run google/cellgemma-e4b on an 8 GB consumer GPU.")
-    ap.add_argument("--drug", default="Panobinostat", help="Drug name")
-    ap.add_argument("--smiles", default="Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1", help="Canonical SMILES")
-    ap.add_argument("--conc", default="0.5 uM", help="Drug concentration with units")
-    ap.add_argument("--dataset", default="tahoe", help="CellGemma ExpressionDecoder dataset (e.g. tahoe, k562)")
-    ap.add_argument("--cell-idx", type=int, default=32, help="Control cell index from controls_sample.json")
+    ap = argparse.ArgumentParser(
+        prog="cellgemma-8gb",
+        description="Run google/cellgemma-e4b on an 8 GB consumer GPU (3.5 GB base VRAM, bit-exact FileSeek PLE).",
+    )
+    ap.add_argument("--drug", default=None, help="Drug name (default: Panobinostat if no --knockdown/--cytokine given)")
+    ap.add_argument("--smiles", default=None, help="Canonical SMILES string (required when using --drug)")
+    ap.add_argument("--conc", default="0.5 uM", help="Drug concentration with units (avoid 0.0 uM; use null SMILES instead)")
+    ap.add_argument("--knockdown", nargs="+", default=None, help="One or more gene symbols for CRISPRi knockdown (e.g. --knockdown HDAC1 HDAC6)")
+    ap.add_argument("--cytokine", default=None, help="Optional cytokine gene symbol (e.g. --cytokine IFNG)")
+    ap.add_argument("--dataset", default="tahoe", help="Official CellGemma decoder name (default: tahoe; see --list-decoders)")
+    ap.add_argument("--cell-idx", type=int, default=32, help="Control cell index from controls_sample.json (for tahoe/k562)")
+    ap.add_argument("--control-json", default=None, help="Optional custom JSON file with {'genes': [...], 'expression': [...]} for any decoder")
     ap.add_argument("--max-tokens", type=int, default=420, help="Max residual DEG tokens to generate")
+    ap.add_argument("--temperature", type=float, default=0.7, help="Sampling temperature (0 for greedy)")
     ap.add_argument("--seed", type=int, default=42, help="Random seed")
     ap.add_argument("--cache-dir", default=None, help="Optional Hugging Face cache directory")
+    ap.add_argument("--output", default=None, help="Optional path to save structured JSON prediction output")
+    ap.add_argument("--list-decoders", action="store_true", help="List all 13 official google/cellgemma-e4b decoders and exit")
     args = ap.parse_args()
+
+    if args.list_decoders:
+        print("Official google/cellgemma-e4b ExpressionDecoders (13):")
+        for name in OFFICIAL_DECODERS:
+            sample_tag = " (included in controls_sample.json)" if name in ("tahoe", "k562") else " (pass --control-json)"
+            print(f"  - {name}{sample_tag}")
+        return
+
+    # Build perturbation text cleanly for drug, CRISPRi knockdown, cytokine, or combinations
+    pert_blocks: list[str] = []
+    if args.knockdown or args.cytokine:
+        kg = load_hf_json("kg_sentences.json", cache_dir=args.cache_dir)
+        if args.cytokine:
+            ck = args.cytokine.upper()
+            desc = kg.get(ck, ck).strip()
+            pert_blocks.append(f"Cytokine: {desc}")
+        if args.knockdown:
+            for gene in args.knockdown:
+                g = gene.upper()
+                desc = kg.get(g, g).strip()
+                pert_blocks.append(f"Gene knockdown: {desc}")
+
+    if args.drug or args.smiles or not pert_blocks:
+        drug = args.drug or "Panobinostat"
+        smiles = args.smiles or "Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1"
+        if args.conc.strip().startswith("0.0 ") or args.conc.strip() == "0 uM":
+            print(
+                "[Warning] Concentration '0.0 uM' can leak low-dose priming in CellGemma (Exp 7A). "
+                "For a true vehicle null control, use an inert SMILES (e.g. --smiles CCO).",
+                file=sys.stderr,
+            )
+        pert_blocks.append(f"Drug name: {drug}\nDrug SMILES: {smiles}\nConcentration: {args.conc}")
+
+    pert = "\n".join(pert_blocks)
 
     t0 = time.time()
     decoder, mean_deltas = load_decoder(args.dataset, cache_dir=args.cache_dir)
-    controls = load_hf_json("controls_sample.json", cache_dir=args.cache_dir)[args.dataset]
-    genes = [g.upper() for g in controls["genes"]]
+    if args.control_json:
+        custom = json.loads(Path(args.control_json).read_text(encoding="utf-8"))
+        genes = [g.upper() for g in custom["genes"]]
+        ctrl_expr = np.array(custom["expression"], dtype=np.float32)
+    else:
+        controls_all = load_hf_json("controls_sample.json", cache_dir=args.cache_dir)
+        if args.dataset not in controls_all:
+            raise SystemExit(
+                f"Dataset '{args.dataset}' is not in controls_sample.json (available: {list(controls_all.keys())}). "
+                "Provide your own cell vector via --control-json."
+            )
+        controls = controls_all[args.dataset]
+        genes = [g.upper() for g in controls["genes"]]
+        ctrl_expr = np.array(controls["cells"][args.cell_idx]["expression"], dtype=np.float32)
+
     gene_to_idx = {g: i for i, g in enumerate(genes)}
-    ctrl_expr = np.array(controls["cells"][args.cell_idx]["expression"], dtype=np.float32)
-    mean_vec = np.array([mean_deltas[g] for g in genes], dtype=np.float32)
+    mean_vec = np.array([mean_deltas.get(g, 0.0) for g in genes], dtype=np.float32)
     baseline = np.maximum(0.0, ctrl_expr + mean_vec)
 
     tokenizer, model = load_cellgemma_4bit(torch.bfloat16, cache_dir=args.cache_dir)
     eot_id = tokenizer.convert_tokens_to_ids("<turn|>")
 
-    pert = f"Drug name: {args.drug}\nDrug SMILES: {args.smiles}\nConcentration: {args.conc}"
     prompt = build_prompt(pert, genes, ctrl_expr, baseline)
     inputs = tokenizer(f"<bos><|turn>user\n{prompt}<turn|>\n<|turn>model\n", return_tensors="pt", add_special_tokens=False).to("cuda:0")
 
     t1 = time.time()
     torch.manual_seed(args.seed)
+    gen_kwargs = {
+        "max_new_tokens": args.max_tokens,
+        "do_sample": args.temperature > 0,
+        "pad_token_id": tokenizer.pad_token_id,
+        "eos_token_id": [tokenizer.eos_token_id, eot_id],
+    }
+    if args.temperature > 0:
+        gen_kwargs["temperature"] = args.temperature
     with torch.no_grad():
-        out = model.generate(
-            **inputs,
-            max_new_tokens=args.max_tokens,
-            do_sample=True,
-            temperature=0.7,
-            pad_token_id=tokenizer.pad_token_id,
-            eos_token_id=[tokenizer.eos_token_id, eot_id],
-        )
+        out = model.generate(**inputs, **gen_kwargs)
     gen_tokens = out[0, inputs["input_ids"].shape[1] :]
     text = tokenizer.decode(gen_tokens, skip_special_tokens=True).strip()
     up, down, _, pred_lfc = reconstruct_expression(text, genes, gene_to_idx, ctrl_expr, baseline, decoder)
 
-    print(f"\nDone in {time.time()-t1:.1f}s ({len(gen_tokens)} tokens) | Total {time.time()-t0:.1f}s | Peak VRAM {torch.cuda.max_memory_allocated()/1e9:.2f} GB")
+    elapsed = round(time.time() - t1, 2)
+    peak_gb = round(torch.cuda.max_memory_allocated() / 1e9, 2)
+    top_idx = np.argsort(pred_lfc)[::-1][:15]
+    bot_idx = np.argsort(pred_lfc)[:15]
+    top_lfc = [(genes[i], round(float(pred_lfc[i]), 4)) for i in top_idx]
+    bot_lfc = [(genes[i], round(float(pred_lfc[i]), 4)) for i in bot_idx]
+
+    print(f"\nDone in {elapsed:.1f}s ({len(gen_tokens)} tokens) | Total {time.time()-t0:.1f}s | Peak VRAM {peak_gb:.2f} GB")
     print(f"Top 15 UP residual:   {up[:15]}")
     print(f"Top 15 DOWN residual: {down[:15]}")
-    top_idx = np.argsort(pred_lfc)[::-1][:10]
-    print("Top 10 reconstructed Δ log1p:", [(genes[i], round(float(pred_lfc[i]), 3)) for i in top_idx])
+    print("Top 10 reconstructed Δ log1p (UP):  ", top_lfc[:10])
+    print("Top 10 reconstructed Δ log1p (DOWN):", bot_lfc[:10])
+
+    if args.output:
+        payload = {
+            "dataset": args.dataset,
+            "cell_idx": args.cell_idx if not args.control_json else None,
+            "perturbation": pert,
+            "elapsed_s": elapsed,
+            "peak_vram_gb": peak_gb,
+            "tokens_generated": int(len(gen_tokens)),
+            "top_residual_up": up[:50],
+            "top_residual_down": down[:50],
+            "top_lfc_up": top_lfc,
+            "top_lfc_down": bot_lfc,
+        }
+        Path(args.output).write_text(json.dumps(payload, indent=2), encoding="utf-8")
+        print(f"Saved JSON output to {args.output}")
 
 
 if __name__ == "__main__":

@@ -4,6 +4,9 @@ venv/
 .offload/
 __pycache__/
 *.py[cod]
+*.egg-info/
+build/
+dist/
 *.safetensors
 *.bin
 *.pt
