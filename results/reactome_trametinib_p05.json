@@ -1,0 +1,684 @@
+{
+  "summary": {
+    "token": "MjAyNjEyMDEyMjI1NDFfMjQ0NzA%3D",
+    "projection": false,
+    "interactors": false,
+    "type": "OVERREPRESENTATION",
+    "sampleName": "",
+    "text": true,
+    "includeDisease": true
+  },
+  "expression": {
+    "columnNames": []
+  },
+  "identifiersNotFound": 9,
+  "pathwaysFound": 21,
+  "pathways": [
+    {
+      "stId": "R-SSC-352238",
+      "dbId": 10595576,
+      "name": "Breakdown of the nuclear lamina",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 4,
+        "found": 2,
+        "ratio": 0.00038528221922558276,
+        "pValue": 0.0009615867870056416,
+        "fdr": 0.10769772014463186,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.00036487472634395525
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-BTA-1236977",
+      "dbId": 10482941,
+      "name": "Endosomal/Vacuolar pathway",
+      "species": {
+        "dbId": 48898,
+        "taxId": "9913",
+        "name": "Bos taurus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 13,
+        "found": 2,
+        "ratio": 0.0012060487985898506,
+        "pValue": 0.008856457291619768,
+        "fdr": 0.6533594185850051,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 3,
+        "ratio": 0.00034997666822211853
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-877300",
+      "dbId": 877300,
+      "name": "Interferon gamma signaling",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 177,
+        "found": 5,
+        "ratio": 0.01087557603686636,
+        "pValue": 0.009022402889814374,
+        "fdr": 0.4353819051341309,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 23,
+        "found": 17,
+        "ratio": 0.001422475106685633
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-4419969",
+      "dbId": 4419969,
+      "name": "Depolymerization of the Nuclear Lamina",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 23,
+        "found": 2,
+        "ratio": 0.00141321044546851,
+        "pValue": 0.011972523030843174,
+        "fdr": 0.4353819051341309,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 6,
+        "found": 2,
+        "ratio": 0.0003710804626136434
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-2995383",
+      "dbId": 2995383,
+      "name": "Initiation of Nuclear Envelope (NE) Reformation",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 27,
+        "found": 2,
+        "ratio": 0.0016589861751152074,
+        "pValue": 0.016197802104026437,
+        "fdr": 0.4353819051341309,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 7,
+        "found": 1,
+        "ratio": 0.000432927206382584
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-4419969",
+      "dbId": 10596740,
+      "name": "Depolymerization of the Nuclear Lamina",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 18,
+        "found": 2,
+        "ratio": 0.0017337699865151224,
+        "pValue": 0.017592292384927988,
+        "fdr": 0.6595937923359378,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 5,
+        "found": 2,
+        "ratio": 0.0006081245439065921
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-352238",
+      "dbId": 352238,
+      "name": "Breakdown of the nuclear lamina",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.00018433179723502304,
+        "pValue": 0.021157433063212827,
+        "fdr": 0.4353819051341309,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.0001855402313068217
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-156902",
+      "dbId": 10594860,
+      "name": "Peptide chain elongation",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 1,
+        "ratio": 0.00019264110961279138,
+        "pValue": 0.022100643205964166,
+        "fdr": 0.6595937923359378,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 1,
+        "found": 1,
+        "ratio": 0.00012162490878131841
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-CFA-156902",
+      "dbId": 10366647,
+      "name": "Peptide chain elongation",
+      "species": {
+        "dbId": 49646,
+        "taxId": "9615",
+        "name": "Canis familiaris"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 1,
+        "ratio": 0.00019936204146730463,
+        "pValue": 0.02286289324654378,
+        "fdr": 0.7150878794121142,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 1,
+        "found": 1,
+        "ratio": 0.00012496875781054737
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-GGA-156902",
+      "dbId": 10866329,
+      "name": "Peptide chain elongation",
+      "species": {
+        "dbId": 49591,
+        "taxId": "9031",
+        "name": "Gallus gallus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 1,
+        "ratio": 0.0002248201438848921,
+        "pValue": 0.025744869512357327,
+        "fdr": 0.6399712776495454,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 1,
+        "found": 1,
+        "ratio": 0.00013599891200870393
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-8985801",
+      "dbId": 8985801,
+      "name": "Regulation of cortical dendrite branching",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 4,
+        "found": 1,
+        "ratio": 0.0002457757296466974,
+        "pValue": 0.028110815506991238,
+        "fdr": 0.4353819051341309,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 2,
+        "ratio": 0.00012369348753788113
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-MMU-352238",
+      "dbId": 10118826,
+      "name": "Breakdown of the nuclear lamina",
+      "species": {
+        "dbId": 48892,
+        "taxId": "10090",
+        "name": "Mus musculus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.00026785714285714287,
+        "pValue": 0.030597707459212975,
+        "fdr": 0.6158769086440165,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.0003357206803939123
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-XTR-156902",
+      "dbId": 10768701,
+      "name": "Peptide chain elongation",
+      "species": {
+        "dbId": 205621,
+        "taxId": "8364",
+        "name": "Xenopus tropicalis"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 1,
+        "ratio": 0.0002737101409607226,
+        "pValue": 0.031255835761385464,
+        "fdr": 0.7210089214039503,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 1,
+        "found": 1,
+        "ratio": 0.00017596339961288053
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-BTA-352238",
+      "dbId": 10482251,
+      "name": "Breakdown of the nuclear lamina",
+      "species": {
+        "dbId": 48898,
+        "taxId": "9913",
+        "name": "Bos taurus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.00027831895352073476,
+        "pValue": 0.03177375244819891,
+        "fdr": 0.6533594185850051,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.00034997666822211853
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-RNO-352238",
+      "dbId": 10260154,
+      "name": "Breakdown of the nuclear lamina",
+      "species": {
+        "dbId": 48895,
+        "taxId": "10116",
+        "name": "Rattus norvegicus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.0002805836139169473,
+        "pValue": 0.03202814374427487,
+        "fdr": 0.70521916595498,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.0003449068751437112
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-2995383",
+      "dbId": 10596612,
+      "name": "Initiation of Nuclear Envelope (NE) Reformation",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 25,
+        "found": 2,
+        "ratio": 0.002408013870159892,
+        "pValue": 0.03227117401054291,
+        "fdr": 0.6595937923359378,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 7,
+        "found": 1,
+        "ratio": 0.0008513743614692289
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-CFA-352238",
+      "dbId": 10367385,
+      "name": "Breakdown of the nuclear lamina",
+      "species": {
+        "dbId": 49646,
+        "taxId": "9615",
+        "name": "Canis familiaris"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.0002990430622009569,
+        "pValue": 0.034099240033807265,
+        "fdr": 0.7150878794121142,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.00037490627343164207
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-DRE-352238",
+      "dbId": 10688090,
+      "name": "Breakdown of the nuclear lamina",
+      "species": {
+        "dbId": 68323,
+        "taxId": "7955",
+        "name": "Danio rerio"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.0003711493257453916,
+        "pValue": 0.042147340907547015,
+        "fdr": 0.770792453091552,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.0004806921967633392
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-BTA-1236974",
+      "dbId": 10482945,
+      "name": "ER-Phagosome pathway",
+      "species": {
+        "dbId": 48898,
+        "taxId": "9913",
+        "name": "Bos taurus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 31,
+        "found": 2,
+        "ratio": 0.002875962519714259,
+        "pValue": 0.04446153128600794,
+        "fdr": 0.6533594185850051,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 2,
+        "ratio": 0.00034997666822211853
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-XTR-352238",
+      "dbId": 10769355,
+      "name": "Breakdown of the nuclear lamina",
+      "species": {
+        "dbId": 205621,
+        "taxId": "8364",
+        "name": "Xenopus tropicalis"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.0004105652114410839,
+        "pValue": 0.046518583497954236,
+        "fdr": 0.7210089214039503,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.0005278901988386416
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-165158",
+      "dbId": 165158,
+      "name": "Activation of AKT2",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 7,
+        "found": 1,
+        "ratio": 0.00043010752688172043,
+        "pValue": 0.048678497513807484,
+        "fdr": 0.4353819051341309,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 2,
+        "ratio": 0.0001855402313068217
+      },
+      "inDisease": false
+    }
+  ],
+  "resourceSummary": [
+    {
+      "resource": "TOTAL",
+      "pathways": 1251,
+      "filtered": 1251
+    },
+    {
+      "resource": "UNIPROT",
+      "pathways": 1251,
+      "filtered": 1251
+    },
+    {
+      "resource": "ENSEMBL",
+      "pathways": 22,
+      "filtered": 22
+    }
+  ],
+  "speciesSummary": [
+    {
+      "dbId": 48887,
+      "taxId": "9606",
+      "name": "Homo sapiens",
+      "pathways": 327,
+      "filtered": 327
+    },
+    {
+      "dbId": 48898,
+      "taxId": "9913",
+      "name": "Bos taurus",
+      "pathways": 117,
+      "filtered": 117
+    },
+    {
+      "dbId": 48895,
+      "taxId": "10116",
+      "name": "Rattus norvegicus",
+      "pathways": 113,
+      "filtered": 113
+    },
+    {
+      "dbId": 49633,
+      "taxId": "9823",
+      "name": "Sus scrofa",
+      "pathways": 112,
+      "filtered": 112
+    },
+    {
+      "dbId": 48892,
+      "taxId": "10090",
+      "name": "Mus musculus",
+      "pathways": 112,
+      "filtered": 112
+    },
+    {
+      "dbId": 49646,
+      "taxId": "9615",
+      "name": "Canis familiaris",
+      "pathways": 106,
+      "filtered": 106
+    },
+    {
+      "dbId": 49591,
+      "taxId": "9031",
+      "name": "Gallus gallus",
+      "pathways": 97,
+      "filtered": 97
+    },
+    {
+      "dbId": 205621,
+      "taxId": "8364",
+      "name": "Xenopus tropicalis",
+      "pathways": 87,
+      "filtered": 87
+    },
+    {
+      "dbId": 68323,
+      "taxId": "7955",
+      "name": "Danio rerio",
+      "pathways": 74,
+      "filtered": 74
+    },
+    {
+      "dbId": 56210,
+      "taxId": "7227",
+      "name": "Drosophila melanogaster",
+      "pathways": 72,
+      "filtered": 72
+    },
+    {
+      "dbId": 170941,
+      "taxId": "44689",
+      "name": "Dictyostelium discoideum",
+      "pathways": 34,
+      "filtered": 34
+    }
+  ],
+  "warnings": [
+    "Missing header. Using a default one."
+  ]
+}

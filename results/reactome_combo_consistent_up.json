@@ -1,0 +1,1697 @@
+{
+  "summary": {
+    "token": "MjAyNjEyMDEyMzQ3MDBfMjQ1Mzk%3D",
+    "projection": false,
+    "interactors": false,
+    "type": "OVERREPRESENTATION",
+    "sampleName": "",
+    "text": true,
+    "includeDisease": true
+  },
+  "expression": {
+    "columnNames": []
+  },
+  "identifiersNotFound": 3,
+  "pathwaysFound": 58,
+  "pathways": [
+    {
+      "stId": "R-HSA-381183",
+      "dbId": 381183,
+      "name": "ATF6 (ATF6-alpha) activates chaperone genes",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 15,
+        "found": 6,
+        "ratio": 0.0009216589861751152,
+        "pValue": 8.466727208222835e-09,
+        "fdr": 3.34435724724802e-06,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 5,
+        "found": 3,
+        "ratio": 0.00030923371884470285
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-381033",
+      "dbId": 381033,
+      "name": "ATF6 (ATF6-alpha) activates chaperones",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 17,
+        "found": 6,
+        "ratio": 0.001044546850998464,
+        "pValue": 1.766828250371333e-08,
+        "fdr": 3.4806516532315257e-06,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 10,
+        "found": 4,
+        "ratio": 0.0006184674376894057
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-156902",
+      "dbId": 156902,
+      "name": "Peptide chain elongation",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 97,
+        "found": 7,
+        "ratio": 0.005960061443932412,
+        "pValue": 4.065881138393124e-05,
+        "fdr": 0.004393255735499646,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 5,
+        "found": 5,
+        "ratio": 0.00030923371884470285
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-975956",
+      "dbId": 975956,
+      "name": "Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC)",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 101,
+        "found": 7,
+        "ratio": 0.006205837173579109,
+        "pValue": 5.230775303854962e-05,
+        "fdr": 0.004393255735499646,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 1,
+        "found": 1,
+        "ratio": 6.184674376894056e-05
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-156842",
+      "dbId": 156842,
+      "name": "Eukaryotic Translation Elongation",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 102,
+        "found": 7,
+        "ratio": 0.006267281105990783,
+        "pValue": 5.561083209493223e-05,
+        "fdr": 0.004393255735499646,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 9,
+        "found": 5,
+        "ratio": 0.0005566206939204651
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-381119",
+      "dbId": 381119,
+      "name": "Unfolded Protein Response (UPR)",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": false,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 156,
+        "found": 8,
+        "ratio": 0.009585253456221198,
+        "pValue": 0.00012302434091271408,
+        "fdr": 0.007917280918046998,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 99,
+        "found": 8,
+        "ratio": 0.006122827633125116
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-156827",
+      "dbId": 156827,
+      "name": "L13a-mediated translational silencing of Ceruloplasmin expression",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 120,
+        "found": 7,
+        "ratio": 0.007373271889400922,
+        "pValue": 0.00015094950050897893,
+        "fdr": 0.007917280918046998,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 2,
+        "ratio": 0.0001855402313068217
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-927802",
+      "dbId": 927802,
+      "name": "Nonsense-Mediated Decay (NMD)",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": false,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 124,
+        "found": 7,
+        "ratio": 0.007619047619047619,
+        "pValue": 0.0001841228120476046,
+        "fdr": 0.007917280918046998,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 6,
+        "found": 6,
+        "ratio": 0.0003710804626136434
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-975957",
+      "dbId": 975957,
+      "name": "Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC)",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 124,
+        "found": 7,
+        "ratio": 0.007619047619047619,
+        "pValue": 0.0001841228120476046,
+        "fdr": 0.007917280918046998,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 5,
+        "found": 5,
+        "ratio": 0.00030923371884470285
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-72613",
+      "dbId": 72613,
+      "name": "Eukaryotic Translation Initiation",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": false,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 130,
+        "found": 7,
+        "ratio": 0.007987711213517665,
+        "pValue": 0.0002447137168629654,
+        "fdr": 0.008564980090203789,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 21,
+        "found": 12,
+        "ratio": 0.0012987816191477519
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-72737",
+      "dbId": 72737,
+      "name": "Cap-dependent Translation Initiation",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": false,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 130,
+        "found": 7,
+        "ratio": 0.007987711213517665,
+        "pValue": 0.0002447137168629654,
+        "fdr": 0.008564980090203789,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 18,
+        "found": 10,
+        "ratio": 0.0011132413878409302
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-MMU-975956",
+      "dbId": 10119406,
+      "name": "Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC)",
+      "species": {
+        "dbId": 48892,
+        "taxId": "10090",
+        "name": "Mus musculus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 93,
+        "found": 7,
+        "ratio": 0.00830357142857143,
+        "pValue": 0.00030856299875214876,
+        "fdr": 0.041687652140316556,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 1,
+        "found": 1,
+        "ratio": 0.00011190689346463742
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-72649",
+      "dbId": 72649,
+      "name": "Translation initiation complex formation",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 62,
+        "found": 5,
+        "ratio": 0.0038095238095238095,
+        "pValue": 0.0003191035859564373,
+        "fdr": 0.010211314750605993,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 2,
+        "ratio": 0.00012369348753788113
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-9954714",
+      "dbId": 9954714,
+      "name": "PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 100,
+        "found": 6,
+        "ratio": 0.006144393241167435,
+        "pValue": 0.00038833859085296574,
+        "fdr": 0.011650157725588972,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 3,
+        "ratio": 0.0001855402313068217
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-72662",
+      "dbId": 72662,
+      "name": "Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 66,
+        "found": 5,
+        "ratio": 0.004055299539170507,
+        "pValue": 0.00042341254583877497,
+        "fdr": 0.011855551283485699,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 6,
+        "found": 2,
+        "ratio": 0.0003710804626136434
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-9954716",
+      "dbId": 9954716,
+      "name": "ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 105,
+        "found": 6,
+        "ratio": 0.0064516129032258064,
+        "pValue": 0.0005010214873829577,
+        "fdr": 0.012105617738421004,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 4,
+        "found": 4,
+        "ratio": 0.00024738697507576226
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-72689",
+      "dbId": 72689,
+      "name": "Formation of a pool of free 40S subunits",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 106,
+        "found": 6,
+        "ratio": 0.006513056835637481,
+        "pValue": 0.0005263312060183045,
+        "fdr": 0.012105617738421004,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 2,
+        "ratio": 0.00012369348753788113
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-72764",
+      "dbId": 72764,
+      "name": "Eukaryotic Translation Termination",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 106,
+        "found": 6,
+        "ratio": 0.006513056835637481,
+        "pValue": 0.0005263312060183045,
+        "fdr": 0.012105617738421004,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 5,
+        "found": 3,
+        "ratio": 0.00030923371884470285
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-975956",
+      "dbId": 10596134,
+      "name": "Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC)",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 96,
+        "found": 7,
+        "ratio": 0.009246773261413986,
+        "pValue": 0.0005822038975030752,
+        "fdr": 0.023401245103123358,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 1,
+        "found": 1,
+        "ratio": 0.00012162490878131841
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-168255",
+      "dbId": 168255,
+      "name": "Influenza Infection",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 200,
+        "found": 8,
+        "ratio": 0.01228878648233487,
+        "pValue": 0.0006375067613795249,
+        "fdr": 0.012797314390589065,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 61,
+        "found": 4,
+        "ratio": 0.0037726513699053747
+      },
+      "inDisease": true
+    },
+    {
+      "stId": "R-HSA-9735869",
+      "dbId": 9735869,
+      "name": "SARS-CoV-1 modulates host translation machinery",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 41,
+        "found": 4,
+        "ratio": 0.0025192012288786482,
+        "pValue": 0.0006398657195294533,
+        "fdr": 0.012797314390589065,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.0001855402313068217
+      },
+      "inDisease": true
+    },
+    {
+      "stId": "R-HSA-2408557",
+      "dbId": 2408557,
+      "name": "Selenocysteine synthesis",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 112,
+        "found": 6,
+        "ratio": 0.006881720430107527,
+        "pValue": 0.000699780707145603,
+        "fdr": 0.013295833435766458,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 7,
+        "found": 2,
+        "ratio": 0.000432927206382584
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-192823",
+      "dbId": 192823,
+      "name": "Viral mRNA Translation",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 114,
+        "found": 6,
+        "ratio": 0.007004608294930876,
+        "pValue": 0.0007664725661272742,
+        "fdr": 0.01362733744753597,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 2,
+        "ratio": 0.00012369348753788113
+      },
+      "inDisease": true
+    },
+    {
+      "stId": "R-HSA-9633012",
+      "dbId": 9633012,
+      "name": "Response of EIF2AK4 (GCN2) to amino acid deficiency",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 115,
+        "found": 6,
+        "ratio": 0.00706605222734255,
+        "pValue": 0.0008016080851491747,
+        "fdr": 0.01362733744753597,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 16,
+        "found": 4,
+        "ratio": 0.000989547900303049
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-MMU-156827",
+      "dbId": 10118046,
+      "name": "L13a-mediated translational silencing of Ceruloplasmin expression",
+      "species": {
+        "dbId": 48892,
+        "taxId": "10090",
+        "name": "Mus musculus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 110,
+        "found": 7,
+        "ratio": 0.009821428571428571,
+        "pValue": 0.0008262725349150735,
+        "fdr": 0.041687652140316556,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 2,
+        "ratio": 0.00022381378692927484
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-72706",
+      "dbId": 72706,
+      "name": "GTP hydrolysis and joining of the 60S ribosomal subunit",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 120,
+        "found": 6,
+        "ratio": 0.007373271889400922,
+        "pValue": 0.0009963393243600516,
+        "fdr": 0.016937768514120877,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 3,
+        "ratio": 0.0001855402313068217
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-MMU-927802",
+      "dbId": 10119408,
+      "name": "Nonsense-Mediated Decay (NMD)",
+      "species": {
+        "dbId": 48892,
+        "taxId": "10090",
+        "name": "Mus musculus"
+      },
+      "llp": false,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 115,
+        "found": 7,
+        "ratio": 0.010267857142857143,
+        "pValue": 0.0010666189752094324,
+        "fdr": 0.041687652140316556,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 6,
+        "found": 6,
+        "ratio": 0.0006714413607878246
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-MMU-975957",
+      "dbId": 10119410,
+      "name": "Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC)",
+      "species": {
+        "dbId": 48892,
+        "taxId": "10090",
+        "name": "Mus musculus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 115,
+        "found": 7,
+        "ratio": 0.010267857142857143,
+        "pValue": 0.0010666189752094324,
+        "fdr": 0.041687652140316556,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 5,
+        "found": 5,
+        "ratio": 0.0005595344673231871
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-9986646",
+      "dbId": 9986646,
+      "name": "Cotranslational targeting of proteins to the endoplasmic reticulum",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 169,
+        "found": 7,
+        "ratio": 0.010384024577572966,
+        "pValue": 0.0011373742961009459,
+        "fdr": 0.017643905001578086,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 12,
+        "found": 12,
+        "ratio": 0.0007421609252272868
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-9010553",
+      "dbId": 9010553,
+      "name": "Regulation of expression of SLITs and ROBOs",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 170,
+        "found": 7,
+        "ratio": 0.010445468509984639,
+        "pValue": 0.001176260333438539,
+        "fdr": 0.017643905001578086,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 20,
+        "found": 2,
+        "ratio": 0.0012369348753788114
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-156827",
+      "dbId": 10594856,
+      "name": "L13a-mediated translational silencing of Ceruloplasmin expression",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 110,
+        "found": 7,
+        "ratio": 0.010595261028703526,
+        "pValue": 0.0012754389328694105,
+        "fdr": 0.023401245103123358,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 2,
+        "ratio": 0.00024324981756263683
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-168273",
+      "dbId": 168273,
+      "name": "Influenza Viral RNA Transcription and Replication",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 173,
+        "found": 7,
+        "ratio": 0.010629800307219663,
+        "pValue": 0.001299210397550099,
+        "fdr": 0.019488155963251486,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 14,
+        "found": 3,
+        "ratio": 0.000865854412765168
+      },
+      "inDisease": true
+    },
+    {
+      "stId": "R-MMU-72649",
+      "dbId": 10118044,
+      "name": "Translation initiation complex formation",
+      "species": {
+        "dbId": 48892,
+        "taxId": "10090",
+        "name": "Mus musculus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 59,
+        "found": 5,
+        "ratio": 0.005267857142857143,
+        "pValue": 0.0013526257184368617,
+        "fdr": 0.041687652140316556,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 2,
+        "ratio": 0.00022381378692927484
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-MMU-72613",
+      "dbId": 10117518,
+      "name": "Eukaryotic Translation Initiation",
+      "species": {
+        "dbId": 48892,
+        "taxId": "10090",
+        "name": "Mus musculus"
+      },
+      "llp": false,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 122,
+        "found": 7,
+        "ratio": 0.010892857142857143,
+        "pValue": 0.0014918502984129223,
+        "fdr": 0.041687652140316556,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 19,
+        "found": 12,
+        "ratio": 0.002126230975828111
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-MMU-72737",
+      "dbId": 10117516,
+      "name": "Cap-dependent Translation Initiation",
+      "species": {
+        "dbId": 48892,
+        "taxId": "10090",
+        "name": "Mus musculus"
+      },
+      "llp": false,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 122,
+        "found": 7,
+        "ratio": 0.010892857142857143,
+        "pValue": 0.0014918502984129223,
+        "fdr": 0.041687652140316556,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 17,
+        "found": 10,
+        "ratio": 0.0019024171888988362
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-352238",
+      "dbId": 10595576,
+      "name": "Breakdown of the nuclear lamina",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 4,
+        "found": 2,
+        "ratio": 0.00038528221922558276,
+        "pValue": 0.0016392827733072712,
+        "fdr": 0.023401245103123358,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.00036487472634395525
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-MMU-9954714",
+      "dbId": 10120976,
+      "name": "PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA",
+      "species": {
+        "dbId": 48892,
+        "taxId": "10090",
+        "name": "Mus musculus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 92,
+        "found": 6,
+        "ratio": 0.008214285714285714,
+        "pValue": 0.0017174312999094221,
+        "fdr": 0.041687652140316556,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 3,
+        "ratio": 0.0003357206803939123
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-72649",
+      "dbId": 10594854,
+      "name": "Translation initiation complex formation",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 58,
+        "found": 5,
+        "ratio": 0.00558659217877095,
+        "pValue": 0.001746042610690779,
+        "fdr": 0.023401245103123358,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 2,
+        "ratio": 0.00024324981756263683
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-72695",
+      "dbId": 72695,
+      "name": "Formation of the ternary complex, and subsequently, the 43S complex",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 54,
+        "found": 4,
+        "ratio": 0.0033179723502304147,
+        "pValue": 0.0017537705302963502,
+        "fdr": 0.024552787424148903,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.0001855402313068217
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-MMU-72662",
+      "dbId": 10117522,
+      "name": "Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S",
+      "species": {
+        "dbId": 48892,
+        "taxId": "10090",
+        "name": "Mus musculus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 63,
+        "found": 5,
+        "ratio": 0.005625,
+        "pValue": 0.0017985516917123912,
+        "fdr": 0.041687652140316556,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 5,
+        "found": 2,
+        "ratio": 0.0005595344673231871
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-MMU-9954716",
+      "dbId": 10120970,
+      "name": "ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA",
+      "species": {
+        "dbId": 48892,
+        "taxId": "10090",
+        "name": "Mus musculus"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 93,
+        "found": 6,
+        "ratio": 0.00830357142857143,
+        "pValue": 0.001812506614796372,
+        "fdr": 0.041687652140316556,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 3,
+        "ratio": 0.0003357206803939123
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-72662",
+      "dbId": 10594340,
+      "name": "Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 59,
+        "found": 5,
+        "ratio": 0.005682912733577346,
+        "pValue": 0.0018799028381227822,
+        "fdr": 0.023401245103123358,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 2,
+        "ratio": 0.00036487472634395525
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-927802",
+      "dbId": 10596136,
+      "name": "Nonsense-Mediated Decay (NMD)",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": false,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 118,
+        "found": 7,
+        "ratio": 0.011365825467154691,
+        "pValue": 0.0018936402859359713,
+        "fdr": 0.023401245103123358,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 6,
+        "found": 6,
+        "ratio": 0.0007297494526879105
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-975957",
+      "dbId": 10596138,
+      "name": "Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC)",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 118,
+        "found": 7,
+        "ratio": 0.011365825467154691,
+        "pValue": 0.0018936402859359713,
+        "fdr": 0.023401245103123358,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 5,
+        "found": 5,
+        "ratio": 0.0006081245439065921
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-6791226",
+      "dbId": 6791226,
+      "name": "Major pathway of rRNA processing in the nucleolus and cytosol",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 189,
+        "found": 7,
+        "ratio": 0.011612903225806452,
+        "pValue": 0.0021344687198397994,
+        "fdr": 0.02988256207775719,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 7,
+        "found": 4,
+        "ratio": 0.000432927206382584
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-72613",
+      "dbId": 10594338,
+      "name": "Eukaryotic Translation Initiation",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": false,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 122,
+        "found": 7,
+        "ratio": 0.011751107686380274,
+        "pValue": 0.0022791382717973763,
+        "fdr": 0.023401245103123358,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 16,
+        "found": 11,
+        "ratio": 0.0019459985405010946
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-72737",
+      "dbId": 10594336,
+      "name": "Cap-dependent Translation Initiation",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": false,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 122,
+        "found": 7,
+        "ratio": 0.011751107686380274,
+        "pValue": 0.0022791382717973763,
+        "fdr": 0.023401245103123358,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 14,
+        "found": 9,
+        "ratio": 0.0017027487229384578
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-72706",
+      "dbId": 10594346,
+      "name": "GTP hydrolysis and joining of the 60S ribosomal subunit",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 91,
+        "found": 6,
+        "ratio": 0.008765170487382007,
+        "pValue": 0.0023692221801359103,
+        "fdr": 0.023401245103123358,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 2,
+        "ratio": 0.00024324981756263683
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-9754678",
+      "dbId": 9754678,
+      "name": "SARS-CoV-2 modulates host translation machinery",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 62,
+        "found": 4,
+        "ratio": 0.0038095238095238095,
+        "pValue": 0.0028779406828500775,
+        "fdr": 0.03741322887705101,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 6,
+        "found": 1,
+        "ratio": 0.0003710804626136434
+      },
+      "inDisease": true
+    },
+    {
+      "stId": "R-SSC-9954716",
+      "dbId": 10597704,
+      "name": "ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 95,
+        "found": 6,
+        "ratio": 0.00915045270660759,
+        "pValue": 0.0029251556378904198,
+        "fdr": 0.023401245103123358,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 3,
+        "ratio": 0.00036487472634395525
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-9954714",
+      "dbId": 10597712,
+      "name": "PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 95,
+        "found": 6,
+        "ratio": 0.00915045270660759,
+        "pValue": 0.0029251556378904198,
+        "fdr": 0.023401245103123358,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 3,
+        "ratio": 0.00036487472634395525
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-72702",
+      "dbId": 72702,
+      "name": "Ribosomal scanning and start codon recognition",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 64,
+        "found": 4,
+        "ratio": 0.003932411674347158,
+        "pValue": 0.0032212419635599954,
+        "fdr": 0.04187614552627994,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 2,
+        "ratio": 0.00012369348753788113
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-8868773",
+      "dbId": 8868773,
+      "name": "rRNA processing in the nucleus and cytosol",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": false,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 207,
+        "found": 7,
+        "ratio": 0.01271889400921659,
+        "pValue": 0.0035156392043795837,
+        "fdr": 0.042187670452555004,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 15,
+        "found": 4,
+        "ratio": 0.0009277011565341084
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-9948299",
+      "dbId": 9948299,
+      "name": "Ribosome-associated quality control",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": false,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 155,
+        "found": 6,
+        "ratio": 0.009523809523809525,
+        "pValue": 0.0035519157786606526,
+        "fdr": 0.04262298934392783,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 20,
+        "found": 16,
+        "ratio": 0.0012369348753788114
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-72689",
+      "dbId": 10594348,
+      "name": "Formation of a pool of free 40S subunits",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 100,
+        "found": 6,
+        "ratio": 0.009632055480639569,
+        "pValue": 0.003751005842006716,
+        "fdr": 0.03000804673605373,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 2,
+        "found": 2,
+        "ratio": 0.00024324981756263683
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-5336415",
+      "dbId": 5336415,
+      "name": "Uptake and function of diphtheria toxin",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 10,
+        "found": 2,
+        "ratio": 0.0006144393241167435,
+        "pValue": 0.004075309556966444,
+        "fdr": 0.04482840512663089,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 5,
+        "found": 2,
+        "ratio": 0.00030923371884470285
+      },
+      "inDisease": true
+    },
+    {
+      "stId": "R-SSC-9684482",
+      "dbId": 10597714,
+      "name": "IFIT antiviral response",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 49,
+        "found": 4,
+        "ratio": 0.004719707185513389,
+        "pValue": 0.00610013169065704,
+        "fdr": 0.04270092183459928,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 1,
+        "found": 1,
+        "ratio": 0.00012162490878131841
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-SSC-72695",
+      "dbId": 10594342,
+      "name": "Formation of the ternary complex, and subsequently, the 43S complex",
+      "species": {
+        "dbId": 49633,
+        "taxId": "9823",
+        "name": "Sus scrofa"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 52,
+        "found": 4,
+        "ratio": 0.005008668849932576,
+        "pValue": 0.007482252022583569,
+        "fdr": 0.04489351213550141,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 3,
+        "found": 1,
+        "ratio": 0.00036487472634395525
+      },
+      "inDisease": false
+    }
+  ],
+  "resourceSummary": [
+    {
+      "resource": "TOTAL",
+      "pathways": 1656,
+      "filtered": 1656
+    },
+    {
+      "resource": "UNIPROT",
+      "pathways": 1656,
+      "filtered": 1656
+    },
+    {
+      "resource": "ENSEMBL",
+      "pathways": 16,
+      "filtered": 16
+    }
+  ],
+  "speciesSummary": [
+    {
+      "dbId": 48887,
+      "taxId": "9606",
+      "name": "Homo sapiens",
+      "pathways": 392,
+      "filtered": 392
+    },
+    {
+      "dbId": 48895,
+      "taxId": "10116",
+      "name": "Rattus norvegicus",
+      "pathways": 234,
+      "filtered": 234
+    },
+    {
+      "dbId": 48892,
+      "taxId": "10090",
+      "name": "Mus musculus",
+      "pathways": 233,
+      "filtered": 233
+    },
+    {
+      "dbId": 48898,
+      "taxId": "9913",
+      "name": "Bos taurus",
+      "pathways": 198,
+      "filtered": 198
+    },
+    {
+      "dbId": 205621,
+      "taxId": "8364",
+      "name": "Xenopus tropicalis",
+      "pathways": 124,
+      "filtered": 124
+    },
+    {
+      "dbId": 49646,
+      "taxId": "9615",
+      "name": "Canis familiaris",
+      "pathways": 121,
+      "filtered": 121
+    },
+    {
+      "dbId": 49633,
+      "taxId": "9823",
+      "name": "Sus scrofa",
+      "pathways": 104,
+      "filtered": 104
+    },
+    {
+      "dbId": 49591,
+      "taxId": "9031",
+      "name": "Gallus gallus",
+      "pathways": 104,
+      "filtered": 104
+    },
+    {
+      "dbId": 68323,
+      "taxId": "7955",
+      "name": "Danio rerio",
+      "pathways": 52,
+      "filtered": 52
+    },
+    {
+      "dbId": 56210,
+      "taxId": "7227",
+      "name": "Drosophila melanogaster",
+      "pathways": 26,
+      "filtered": 26
+    },
+    {
+      "dbId": 68322,
+      "taxId": "4932",
+      "name": "Saccharomyces cerevisiae",
+      "pathways": 23,
+      "filtered": 23
+    },
+    {
+      "dbId": 68324,
+      "taxId": "4896",
+      "name": "Schizosaccharomyces pombe",
+      "pathways": 23,
+      "filtered": 23
+    },
+    {
+      "dbId": 170941,
+      "taxId": "44689",
+      "name": "Dictyostelium discoideum",
+      "pathways": 22,
+      "filtered": 22
+    }
+  ],
+  "warnings": [
+    "Missing header. Using a default one."
+  ]
+}

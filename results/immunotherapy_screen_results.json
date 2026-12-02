@@ -1,0 +1,2734 @@
+{
+  "model": "google/cellgemma-e4b (4-bit NF4 + FileSeek PLE)",
+  "dataset": "tahoe",
+  "cell_idx": 32,
+  "cell_id": "95_002_023-lib_1890",
+  "mean_shift_baseline_axes": {
+    "MHC_I_Antigen": 0.0026,
+    "IFN_ViralMimicry": -0.00114,
+    "ICD_Adhesion": 0.01086,
+    "Checkpoint_Escape": 0.01105
+  },
+  "drugs": [
+    {
+      "name": "Panobinostat",
+      "class": "HDAC inhibitor",
+      "role": "Epigenetic chromatin derepression & ICD",
+      "smiles": "Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1",
+      "conc": "0.5 uM",
+      "cell_idx": 32,
+      "cell_id": "95_002_023-lib_1890",
+      "tokens_generated": 420,
+      "elapsed_s": 82.5,
+      "n_up_residual": 105,
+      "n_down_residual": 101,
+      "top_residual_up": [
+        "HSP90B1",
+        "HSP90AA1",
+        "HSPA5",
+        "H3-3B",
+        "ACTG1",
+        "H1-0",
+        "APLP2",
+        "RPL26",
+        "SAT1",
+        "CALR",
+        "CALM1",
+        "EEF2",
+        "TPM3",
+        "MYH9",
+        "RPL35",
+        "SDC4",
+        "HYCC1",
+        "CAMTA1",
+        "OSBPL9",
+        "MTHFD2",
+        "EPB41L2",
+        "ACTN4",
+        "CALM2",
+        "PABPC1",
+        "EEF1D",
+        "RPS16",
+        "MLEC",
+        "RPL23",
+        "PDIA4",
+        "FUS"
+      ],
+      "top_residual_down": [
+        "FNDC3B",
+        "PTPRJ",
+        "AHNAK",
+        "EFNA5",
+        "KDM7A",
+        "SMAD3",
+        "ITGA2",
+        "CTBP2",
+        "AKT3",
+        "USP3",
+        "GBE1",
+        "TRIO",
+        "ECPAS",
+        "MAP3K20",
+        "ANO6",
+        "NEDD4",
+        "VPS54",
+        "CA12",
+        "ARHGAP5",
+        "TAOK1",
+        "BIRC6",
+        "PLOD2",
+        "KANSL1",
+        "PDE8A",
+        "GRB10",
+        "KMT2E",
+        "PLD1",
+        "THSD4",
+        "IGF2BP3",
+        "SPATS2L"
+      ],
+      "top_lfc_up": [
+        [
+          "MYH9",
+          0.2881
+        ],
+        [
+          "EEF2",
+          0.2668
+        ],
+        [
+          "HSP90AA1",
+          0.2667
+        ],
+        [
+          "APLP2",
+          0.2286
+        ],
+        [
+          "TPM3",
+          0.2211
+        ],
+        [
+          "RPL26",
+          0.2183
+        ],
+        [
+          "HSP90B1",
+          0.2003
+        ],
+        [
+          "CALR",
+          0.1841
+        ],
+        [
+          "RPS3",
+          0.1698
+        ],
+        [
+          "SAT1",
+          0.1687
+        ],
+        [
+          "H3-3B",
+          0.1673
+        ],
+        [
+          "PABPC1",
+          0.1572
+        ],
+        [
+          "RPL35",
+          0.1542
+        ],
+        [
+          "SDC4",
+          0.1486
+        ],
+        [
+          "RPL23",
+          0.1448
+        ],
+        [
+          "PPP1R15A",
+          0.1442
+        ],
+        [
+          "H1-0",
+          0.1437
+        ],
+        [
+          "HSPA5",
+          0.143
+        ],
+        [
+          "CALM1",
+          0.1402
+        ],
+        [
+          "ACTG1",
+          0.1398
+        ],
+        [
+          "HSP90AB1",
+          0.1364
+        ],
+        [
+          "CAMTA1",
+          0.134
+        ],
+        [
+          "RPL3",
+          0.1327
+        ],
+        [
+          "CALM2",
+          0.1272
+        ],
+        [
+          "NCL",
+          0.1238
+        ]
+      ],
+      "top_lfc_down": [
+        [
+          "FNDC3B",
+          -0.3285
+        ],
+        [
+          "EFNA5",
+          -0.2569
+        ],
+        [
+          "AHNAK",
+          -0.2437
+        ],
+        [
+          "PTPRJ",
+          -0.2377
+        ],
+        [
+          "AKT3",
+          -0.2185
+        ],
+        [
+          "MT-CO3",
+          -0.2026
+        ],
+        [
+          "KDM7A",
+          -0.2011
+        ],
+        [
+          "USP3",
+          -0.1977
+        ],
+        [
+          "CTBP2",
+          -0.1927
+        ],
+        [
+          "GBE1",
+          -0.1913
+        ],
+        [
+          "BIRC6",
+          -0.1912
+        ],
+        [
+          "TRIO",
+          -0.1882
+        ],
+        [
+          "ITGA2",
+          -0.1874
+        ],
+        [
+          "SMAD3",
+          -0.1785
+        ],
+        [
+          "MAP3K20",
+          -0.1703
+        ],
+        [
+          "MT-ND1",
+          -0.1685
+        ],
+        [
+          "NEDD4",
+          -0.1628
+        ],
+        [
+          "TAOK1",
+          -0.1604
+        ],
+        [
+          "ANO6",
+          -0.1583
+        ],
+        [
+          "CA12",
+          -0.1555
+        ],
+        [
+          "ECPAS",
+          -0.1552
+        ],
+        [
+          "VPS54",
+          -0.1523
+        ],
+        [
+          "MT-ATP6",
+          -0.1499
+        ],
+        [
+          "ARHGAP5",
+          -0.1444
+        ],
+        [
+          "THSD4",
+          -0.1379
+        ]
+      ],
+      "axis_means": {
+        "MHC_I_Antigen": 0.0026,
+        "IFN_ViralMimicry": -0.00114,
+        "ICD_Adhesion": 0.07414,
+        "Checkpoint_Escape": -0.02483
+      },
+      "axis_genes": {
+        "MHC_I_Antigen": {
+          "HLA-A": 0.0086,
+          "HLA-B": 0.0,
+          "HLA-C": 0.0,
+          "B2M": 0.0577,
+          "TAP1": -0.0025,
+          "TAP2": 0.0034,
+          "TAPBP": -0.0377,
+          "PSMB8": 0.0013,
+          "PSMB9": 0.0,
+          "NLRC5": 0.0,
+          "ERAP1": 0.0,
+          "ERAP2": 0.0004
+        },
+        "IFN_ViralMimicry": {
+          "STAT1": -0.0102,
+          "IRF1": 0.0022,
+          "ISG15": 0.0,
+          "IFITM1": 0.0,
+          "IFITM3": 0.0,
+          "GBP1": -0.006,
+          "GBP2": 0.0105,
+          "MX1": -0.0113,
+          "OAS1": 0.0,
+          "CXCL9": 0.0,
+          "CXCL10": 0.0,
+          "IFI27": 0.0,
+          "IFI6": 0.0
+        },
+        "ICD_Adhesion": {
+          "CALR": 0.1841,
+          "HMGB1": 0.0,
+          "HSP90AA1": 0.2667,
+          "HSP90B1": 0.2003,
+          "HSPA5": 0.143,
+          "ICAM1": 0.0049,
+          "FAS": 0.0,
+          "TNFRSF10B": 0.0094,
+          "MICA": 0.005,
+          "MICB": 0.0017,
+          "ULBP1": 0.0004
+        },
+        "Checkpoint_Escape": {
+          "CD274": 0.0012,
+          "CD47": -0.0007,
+          "TGFB1": 0.0,
+          "VEGFA": 0.0286,
+          "MYC": 0.0004,
+          "SMAD3": -0.1785
+        }
+      },
+      "composite_score": 0.08869
+    },
+    {
+      "name": "Silmitasertib",
+      "class": "CK2 inhibitor (CX-4945)",
+      "role": "Kinase immunotherapy sensitizer",
+      "smiles": "O=C(O)c1ccc2c(c1)nc(Nc1cccc(Cl)c1)c1cccnc21",
+      "conc": "0.5 uM",
+      "cell_idx": 32,
+      "cell_id": "95_002_023-lib_1890",
+      "tokens_generated": 420,
+      "elapsed_s": 81.5,
+      "n_up_residual": 104,
+      "n_down_residual": 103,
+      "top_residual_up": [
+        "RPS19",
+        "RPL23",
+        "RPL37A",
+        "RPL31",
+        "RPL26",
+        "RPS3",
+        "RPS8",
+        "RPS27A",
+        "RPL15",
+        "RPL11",
+        "RPLP1",
+        "RPS6",
+        "RPL9",
+        "RPL19",
+        "RPL7",
+        "RPS25",
+        "RPS17",
+        "RPLP2",
+        "SET",
+        "RPL12",
+        "RPL37",
+        "RPL35",
+        "RPS4X",
+        "RPL27",
+        "HSP90AB1",
+        "RPL36",
+        "PTMA",
+        "RPS2",
+        "RPL36A",
+        "HSPD1"
+      ],
+      "top_residual_down": [
+        "FTH1",
+        "P4HB",
+        "AHNAK",
+        "ZFAND6",
+        "CRK",
+        "VMP1",
+        "MT-ND5",
+        "MT-CO1",
+        "AP2B1",
+        "MT-CYB",
+        "MT-ND1",
+        "TFPI",
+        "MT-CO3",
+        "CAPNS1",
+        "LAMA5",
+        "SLCO1B3-SLCO1B7",
+        "EGR1",
+        "RETREG3",
+        "CANT1",
+        "ATG13",
+        "ZNF460",
+        "CDKL5",
+        "GNS",
+        "MT-ND4L",
+        "GORASP2",
+        "TAPBP",
+        "RHEB",
+        "H1-0",
+        "USP53",
+        "IGF1R"
+      ],
+      "top_lfc_up": [
+        [
+          "RPS3",
+          0.2745
+        ],
+        [
+          "HSP90AB1",
+          0.2572
+        ],
+        [
+          "RPL23",
+          0.2508
+        ],
+        [
+          "RPL37A",
+          0.2397
+        ],
+        [
+          "RPL26",
+          0.2321
+        ],
+        [
+          "RPS19",
+          0.232
+        ],
+        [
+          "RPS6",
+          0.213
+        ],
+        [
+          "RPS8",
+          0.21
+        ],
+        [
+          "RPL11",
+          0.1967
+        ],
+        [
+          "SET",
+          0.1929
+        ],
+        [
+          "RPS27A",
+          0.1893
+        ],
+        [
+          "RPS17",
+          0.1889
+        ],
+        [
+          "RPL7",
+          0.1877
+        ],
+        [
+          "NCL",
+          0.187
+        ],
+        [
+          "RPL31",
+          0.1851
+        ],
+        [
+          "RPL19",
+          0.1763
+        ],
+        [
+          "EEF2",
+          0.1758
+        ],
+        [
+          "RPS12",
+          0.1749
+        ],
+        [
+          "RPLP1",
+          0.1668
+        ],
+        [
+          "PPP1R15A",
+          0.1635
+        ],
+        [
+          "RPL9",
+          0.1594
+        ],
+        [
+          "RPL15",
+          0.1591
+        ],
+        [
+          "RPL12",
+          0.1585
+        ],
+        [
+          "RPS2",
+          0.1499
+        ],
+        [
+          "RPS4X",
+          0.1467
+        ]
+      ],
+      "top_lfc_down": [
+        [
+          "MT-CO3",
+          -0.3509
+        ],
+        [
+          "MT-ND1",
+          -0.328
+        ],
+        [
+          "MT-CO1",
+          -0.3232
+        ],
+        [
+          "MT-ND5",
+          -0.2781
+        ],
+        [
+          "MT-CYB",
+          -0.2496
+        ],
+        [
+          "P4HB",
+          -0.2485
+        ],
+        [
+          "AHNAK",
+          -0.2456
+        ],
+        [
+          "FTH1",
+          -0.2169
+        ],
+        [
+          "VMP1",
+          -0.216
+        ],
+        [
+          "ZFAND6",
+          -0.2091
+        ],
+        [
+          "CRK",
+          -0.191
+        ],
+        [
+          "TFPI",
+          -0.1837
+        ],
+        [
+          "AP2B1",
+          -0.1669
+        ],
+        [
+          "MT-ATP6",
+          -0.1499
+        ],
+        [
+          "LAMA5",
+          -0.1377
+        ],
+        [
+          "GORASP2",
+          -0.1273
+        ],
+        [
+          "TAPBP",
+          -0.1213
+        ],
+        [
+          "GAPDH",
+          -0.115
+        ],
+        [
+          "SLC38A2",
+          -0.1138
+        ],
+        [
+          "IGF1R",
+          -0.1057
+        ],
+        [
+          "GNS",
+          -0.1041
+        ],
+        [
+          "MT-ND4L",
+          -0.103
+        ],
+        [
+          "NCOA2",
+          -0.1
+        ],
+        [
+          "CDKL5",
+          -0.0957
+        ],
+        [
+          "ATG7",
+          -0.0951
+        ]
+      ],
+      "axis_means": {
+        "MHC_I_Antigen": -0.00437,
+        "IFN_ViralMimicry": -0.00114,
+        "ICD_Adhesion": 0.01086,
+        "Checkpoint_Escape": 0.01105
+      },
+      "axis_genes": {
+        "MHC_I_Antigen": {
+          "HLA-A": 0.0086,
+          "HLA-B": 0.0,
+          "HLA-C": 0.0,
+          "B2M": 0.0577,
+          "TAP1": -0.0025,
+          "TAP2": 0.0034,
+          "TAPBP": -0.1213,
+          "PSMB8": 0.0013,
+          "PSMB9": 0.0,
+          "NLRC5": 0.0,
+          "ERAP1": 0.0,
+          "ERAP2": 0.0004
+        },
+        "IFN_ViralMimicry": {
+          "STAT1": -0.0102,
+          "IRF1": 0.0022,
+          "ISG15": 0.0,
+          "IFITM1": 0.0,
+          "IFITM3": 0.0,
+          "GBP1": -0.006,
+          "GBP2": 0.0105,
+          "MX1": -0.0113,
+          "OAS1": 0.0,
+          "CXCL9": 0.0,
+          "CXCL10": 0.0,
+          "IFI27": 0.0,
+          "IFI6": 0.0
+        },
+        "ICD_Adhesion": {
+          "CALR": 0.0472,
+          "HMGB1": 0.0,
+          "HSP90AA1": 0.0816,
+          "HSP90B1": 0.0078,
+          "HSPA5": -0.0385,
+          "ICAM1": 0.0049,
+          "FAS": 0.0,
+          "TNFRSF10B": 0.0094,
+          "MICA": 0.005,
+          "MICB": 0.0017,
+          "ULBP1": 0.0004
+        },
+        "Checkpoint_Escape": {
+          "CD274": 0.0012,
+          "CD47": -0.0007,
+          "TGFB1": 0.0,
+          "VEGFA": 0.0286,
+          "MYC": 0.0004,
+          "SMAD3": 0.0368
+        }
+      },
+      "composite_score": -0.00227
+    },
+    {
+      "name": "Decitabine",
+      "class": "DNMT inhibitor",
+      "role": "DNA demethylation / viral mimicry",
+      "smiles": "Nc1nc(=O)n([C@H]2C[C@H](O)[C@@H](CO)O2)cn1",
+      "conc": "0.5 uM",
+      "cell_idx": 32,
+      "cell_id": "95_002_023-lib_1890",
+      "tokens_generated": 420,
+      "elapsed_s": 81.4,
+      "n_up_residual": 104,
+      "n_down_residual": 100,
+      "top_residual_up": [
+        "RPL37A",
+        "RPS19",
+        "RPL23",
+        "RPL15",
+        "RPS27A",
+        "RPS3",
+        "RPL23A",
+        "NACA",
+        "RPL26",
+        "EEF2",
+        "RPS16",
+        "EEF1A1",
+        "UBC",
+        "TPI1",
+        "MSN",
+        "RPL3",
+        "PKM",
+        "RPL4",
+        "PTMA",
+        "RPL12",
+        "FTL",
+        "RPL7A",
+        "RPS17",
+        "RPL28",
+        "HSPD1",
+        "SET",
+        "RPS6",
+        "RPLP0",
+        "MYH9",
+        "RPLP1"
+      ],
+      "top_residual_down": [
+        "FNDC3B",
+        "FBXL2",
+        "RND3",
+        "PTBP3",
+        "TANC2",
+        "KDM4C",
+        "DUSP16",
+        "TFPI",
+        "VMP1",
+        "EXOC6B",
+        "VRK2",
+        "ZBTB20",
+        "NCOA2",
+        "RAI14",
+        "MAP2K4",
+        "MAML3",
+        "GPCPD1",
+        "VCL",
+        "JMJD1C",
+        "BRAF",
+        "DDX17",
+        "MCU",
+        "PARD3",
+        "TAS2R14",
+        "PHF3",
+        "NRIP1",
+        "SGMS1",
+        "MAPK8",
+        "CHMP3",
+        "APPBP2"
+      ],
+      "top_lfc_up": [
+        [
+          "EEF2",
+          0.275
+        ],
+        [
+          "RPS3",
+          0.2738
+        ],
+        [
+          "RPL37A",
+          0.2481
+        ],
+        [
+          "RPL23",
+          0.2457
+        ],
+        [
+          "MYH9",
+          0.2298
+        ],
+        [
+          "RPS19",
+          0.2269
+        ],
+        [
+          "EEF1A1",
+          0.2234
+        ],
+        [
+          "RPL3",
+          0.2203
+        ],
+        [
+          "RPL26",
+          0.2125
+        ],
+        [
+          "RPS27A",
+          0.2027
+        ],
+        [
+          "NACA",
+          0.1924
+        ],
+        [
+          "RPL15",
+          0.1815
+        ],
+        [
+          "HSP90AB1",
+          0.1802
+        ],
+        [
+          "SET",
+          0.1699
+        ],
+        [
+          "RPL4",
+          0.1698
+        ],
+        [
+          "MSN",
+          0.1693
+        ],
+        [
+          "NCL",
+          0.168
+        ],
+        [
+          "RPL23A",
+          0.1678
+        ],
+        [
+          "RPS17",
+          0.1644
+        ],
+        [
+          "RPL12",
+          0.158
+        ],
+        [
+          "UBC",
+          0.1523
+        ],
+        [
+          "RPS6",
+          0.15
+        ],
+        [
+          "FTL",
+          0.1475
+        ],
+        [
+          "RPS16",
+          0.147
+        ],
+        [
+          "TPI1",
+          0.1407
+        ]
+      ],
+      "top_lfc_down": [
+        [
+          "FNDC3B",
+          -0.3271
+        ],
+        [
+          "FBXL2",
+          -0.2281
+        ],
+        [
+          "MT-ND1",
+          -0.2273
+        ],
+        [
+          "PTBP3",
+          -0.2211
+        ],
+        [
+          "TANC2",
+          -0.2161
+        ],
+        [
+          "MT-CO3",
+          -0.2146
+        ],
+        [
+          "ZBTB20",
+          -0.2016
+        ],
+        [
+          "VMP1",
+          -0.2001
+        ],
+        [
+          "KDM4C",
+          -0.1982
+        ],
+        [
+          "TFPI",
+          -0.1973
+        ],
+        [
+          "RAI14",
+          -0.1818
+        ],
+        [
+          "VCL",
+          -0.1716
+        ],
+        [
+          "MAML3",
+          -0.17
+        ],
+        [
+          "PARD3",
+          -0.1692
+        ],
+        [
+          "EXOC6B",
+          -0.1668
+        ],
+        [
+          "DUSP16",
+          -0.1525
+        ],
+        [
+          "NCOA2",
+          -0.1522
+        ],
+        [
+          "MAP2K4",
+          -0.1519
+        ],
+        [
+          "VRK2",
+          -0.1503
+        ],
+        [
+          "MT-ATP6",
+          -0.1499
+        ],
+        [
+          "TAS2R14",
+          -0.1463
+        ],
+        [
+          "RND3",
+          -0.1429
+        ],
+        [
+          "JMJD1C",
+          -0.1367
+        ],
+        [
+          "MCU",
+          -0.1346
+        ],
+        [
+          "DDX17",
+          -0.1309
+        ]
+      ],
+      "axis_means": {
+        "MHC_I_Antigen": 0.0026,
+        "IFN_ViralMimicry": -0.00114,
+        "ICD_Adhesion": 0.01086,
+        "Checkpoint_Escape": 0.01105
+      },
+      "axis_genes": {
+        "MHC_I_Antigen": {
+          "HLA-A": 0.0086,
+          "HLA-B": 0.0,
+          "HLA-C": 0.0,
+          "B2M": 0.0577,
+          "TAP1": -0.0025,
+          "TAP2": 0.0034,
+          "TAPBP": -0.0377,
+          "PSMB8": 0.0013,
+          "PSMB9": 0.0,
+          "NLRC5": 0.0,
+          "ERAP1": 0.0,
+          "ERAP2": 0.0004
+        },
+        "IFN_ViralMimicry": {
+          "STAT1": -0.0102,
+          "IRF1": 0.0022,
+          "ISG15": 0.0,
+          "IFITM1": 0.0,
+          "IFITM3": 0.0,
+          "GBP1": -0.006,
+          "GBP2": 0.0105,
+          "MX1": -0.0113,
+          "OAS1": 0.0,
+          "CXCL9": 0.0,
+          "CXCL10": 0.0,
+          "IFI27": 0.0,
+          "IFI6": 0.0
+        },
+        "ICD_Adhesion": {
+          "CALR": 0.0472,
+          "HMGB1": 0.0,
+          "HSP90AA1": 0.0816,
+          "HSP90B1": 0.0078,
+          "HSPA5": -0.0385,
+          "ICAM1": 0.0049,
+          "FAS": 0.0,
+          "TNFRSF10B": 0.0094,
+          "MICA": 0.005,
+          "MICB": 0.0017,
+          "ULBP1": 0.0004
+        },
+        "Checkpoint_Escape": {
+          "CD274": 0.0012,
+          "CD47": -0.0007,
+          "TGFB1": 0.0,
+          "VEGFA": 0.0286,
+          "MYC": 0.0004,
+          "SMAD3": 0.0368
+        }
+      },
+      "composite_score": 0.00818
+    },
+    {
+      "name": "Trametinib",
+      "class": "MEK1/2 inhibitor",
+      "role": "MAPK blockade -> MHC-I induction",
+      "smiles": "CC(=O)Nc1cccc(-n2c(=O)n(C3CC3)c(=O)c3c(Nc4ccc(I)cc4F)n(C)c(=O)c(C)c32)c1",
+      "conc": "0.5 uM",
+      "cell_idx": 32,
+      "cell_id": "95_002_023-lib_1890",
+      "tokens_generated": 420,
+      "elapsed_s": 81.5,
+      "n_up_residual": 103,
+      "n_down_residual": 103,
+      "top_residual_up": [
+        "ALDH1A1",
+        "LRRFIP2",
+        "ANKRD33B",
+        "PDK1",
+        "PTPRJ",
+        "ROBO1",
+        "SQSTM1",
+        "TGFBI",
+        "LMNA",
+        "IRF1",
+        "NAP1L1",
+        "PCBP2",
+        "HNRNPA3",
+        "SLMAP",
+        "JAK1",
+        "TPT1",
+        "MICAL3",
+        "B2M",
+        "EEF2",
+        "AKR1C2",
+        "MYOF",
+        "AGFG1",
+        "IGF1R",
+        "FTL",
+        "ADAM9",
+        "FAM162A",
+        "TRIO",
+        "TNFAIP2",
+        "GPI",
+        "RPS19"
+      ],
+      "top_residual_down": [
+        "ITGA2",
+        "THSD4",
+        "TANK",
+        "EFNA5",
+        "TFPI",
+        "ARHGAP26",
+        "EPAS1",
+        "ARHGAP5",
+        "VMP1",
+        "PRKCA",
+        "KDM7A",
+        "FNDC3B",
+        "MT-ATP6",
+        "NF1",
+        "PITPNC1",
+        "SIPA1L3",
+        "FLNB",
+        "ABTB3",
+        "SMYD3",
+        "FRMD6",
+        "MT2A",
+        "BACE2",
+        "FMNL2",
+        "ERN1",
+        "SPRED2",
+        "MT-CYB",
+        "SPRED1",
+        "CAPRIN2",
+        "EFL1",
+        "CCDC88A"
+      ],
+      "top_lfc_up": [
+        [
+          "EEF2",
+          0.2367
+        ],
+        [
+          "SQSTM1",
+          0.2151
+        ],
+        [
+          "NAP1L1",
+          0.2143
+        ],
+        [
+          "PTPRJ",
+          0.2054
+        ],
+        [
+          "PCBP2",
+          0.1985
+        ],
+        [
+          "LRRFIP2",
+          0.1906
+        ],
+        [
+          "ANKRD33B",
+          0.188
+        ],
+        [
+          "ALDH1A1",
+          0.1839
+        ],
+        [
+          "B2M",
+          0.1663
+        ],
+        [
+          "ROBO1",
+          0.1611
+        ],
+        [
+          "LMNA",
+          0.1548
+        ],
+        [
+          "PDK1",
+          0.1508
+        ],
+        [
+          "HNRNPA3",
+          0.1501
+        ],
+        [
+          "SLMAP",
+          0.1479
+        ],
+        [
+          "IRF1",
+          0.1466
+        ],
+        [
+          "PPP1R15A",
+          0.1442
+        ],
+        [
+          "TGFBI",
+          0.1425
+        ],
+        [
+          "MYH9",
+          0.142
+        ],
+        [
+          "JAK1",
+          0.1391
+        ],
+        [
+          "HSP90AB1",
+          0.1387
+        ],
+        [
+          "FTL",
+          0.1353
+        ],
+        [
+          "EEF1A1",
+          0.1333
+        ],
+        [
+          "TPT1",
+          0.1306
+        ],
+        [
+          "TNIP1",
+          0.1288
+        ],
+        [
+          "AGFG1",
+          0.1246
+        ]
+      ],
+      "top_lfc_down": [
+        [
+          "MT-ATP6",
+          -0.3162
+        ],
+        [
+          "FNDC3B",
+          -0.262
+        ],
+        [
+          "EFNA5",
+          -0.2586
+        ],
+        [
+          "THSD4",
+          -0.2539
+        ],
+        [
+          "MT-CO3",
+          -0.2344
+        ],
+        [
+          "PRKCA",
+          -0.2237
+        ],
+        [
+          "ITGA2",
+          -0.2135
+        ],
+        [
+          "NF1",
+          -0.2132
+        ],
+        [
+          "TFPI",
+          -0.2112
+        ],
+        [
+          "ARHGAP26",
+          -0.2081
+        ],
+        [
+          "TANK",
+          -0.2059
+        ],
+        [
+          "VMP1",
+          -0.2028
+        ],
+        [
+          "MT-ND1",
+          -0.2011
+        ],
+        [
+          "FLNB",
+          -0.1953
+        ],
+        [
+          "ARHGAP5",
+          -0.1952
+        ],
+        [
+          "EPAS1",
+          -0.18
+        ],
+        [
+          "MT-CYB",
+          -0.1789
+        ],
+        [
+          "KDM7A",
+          -0.1774
+        ],
+        [
+          "SIPA1L3",
+          -0.1692
+        ],
+        [
+          "PITPNC1",
+          -0.1623
+        ],
+        [
+          "SMYD3",
+          -0.1569
+        ],
+        [
+          "FMNL2",
+          -0.1479
+        ],
+        [
+          "ABTB3",
+          -0.1295
+        ],
+        [
+          "MT-CO1",
+          -0.1262
+        ],
+        [
+          "MAML3",
+          -0.1191
+        ]
+      ],
+      "axis_means": {
+        "MHC_I_Antigen": 0.01165,
+        "IFN_ViralMimicry": 0.00997,
+        "ICD_Adhesion": 0.01086,
+        "Checkpoint_Escape": 0.01105
+      },
+      "axis_genes": {
+        "MHC_I_Antigen": {
+          "HLA-A": 0.0086,
+          "HLA-B": 0.0,
+          "HLA-C": 0.0,
+          "B2M": 0.1663,
+          "TAP1": -0.0025,
+          "TAP2": 0.0034,
+          "TAPBP": -0.0377,
+          "PSMB8": 0.0013,
+          "PSMB9": 0.0,
+          "NLRC5": 0.0,
+          "ERAP1": 0.0,
+          "ERAP2": 0.0004
+        },
+        "IFN_ViralMimicry": {
+          "STAT1": -0.0102,
+          "IRF1": 0.1466,
+          "ISG15": 0.0,
+          "IFITM1": 0.0,
+          "IFITM3": 0.0,
+          "GBP1": -0.006,
+          "GBP2": 0.0105,
+          "MX1": -0.0113,
+          "OAS1": 0.0,
+          "CXCL9": 0.0,
+          "CXCL10": 0.0,
+          "IFI27": 0.0,
+          "IFI6": 0.0
+        },
+        "ICD_Adhesion": {
+          "CALR": 0.0472,
+          "HMGB1": 0.0,
+          "HSP90AA1": 0.0816,
+          "HSP90B1": 0.0078,
+          "HSPA5": -0.0385,
+          "ICAM1": 0.0049,
+          "FAS": 0.0,
+          "TNFRSF10B": 0.0094,
+          "MICA": 0.005,
+          "MICB": 0.0017,
+          "ULBP1": 0.0004
+        },
+        "Checkpoint_Escape": {
+          "CD274": 0.0012,
+          "CD47": -0.0007,
+          "TGFB1": 0.0,
+          "VEGFA": 0.0286,
+          "MYC": 0.0004,
+          "SMAD3": 0.0368
+        }
+      },
+      "composite_score": 0.03509
+    },
+    {
+      "name": "Palbociclib",
+      "class": "CDK4/6 inhibitor",
+      "role": "Cell-cycle arrest & viral mimicry",
+      "smiles": "CC(=O)c1c(C)c2cnc(Nc3ccc(N4CCNCC4)cn3)nc2n(C2CCCC2)c1=O",
+      "conc": "0.5 uM",
+      "cell_idx": 32,
+      "cell_id": "95_002_023-lib_1890",
+      "tokens_generated": 420,
+      "elapsed_s": 82.3,
+      "n_up_residual": 104,
+      "n_down_residual": 105,
+      "top_residual_up": [
+        "TM4SF1",
+        "PFKFB3",
+        "TGFBI",
+        "FAT1",
+        "TRIO",
+        "MYOF",
+        "SMAD3",
+        "PLEC",
+        "FAM107B",
+        "ELL2",
+        "SHB",
+        "CRIM1",
+        "HIVEP2",
+        "ADAM17",
+        "NACA",
+        "PDK1",
+        "GPI",
+        "SAMD4A",
+        "MET",
+        "DOT1L",
+        "PDK3",
+        "RPL7A",
+        "EIF4B",
+        "RUNX1",
+        "EEF1A1",
+        "PPP2R2C",
+        "USP9X",
+        "EZR",
+        "PGK1",
+        "MICAL3"
+      ],
+      "top_residual_down": [
+        "MT-ND2",
+        "ARHGAP5",
+        "HIF1A",
+        "TFPI",
+        "RRBP1",
+        "ZBTB20",
+        "CLASP2",
+        "SNX6",
+        "PRKCA",
+        "HGSNAT",
+        "NSMCE2",
+        "SLCO1B3",
+        "NCOA2",
+        "DDX17",
+        "SLCO1B3-SLCO1B7",
+        "MT-ND5",
+        "MT-ATP6",
+        "PNRC1",
+        "MT-CYB",
+        "SRSF1",
+        "YIPF4",
+        "TRPC1",
+        "SENP6",
+        "MT-CO1",
+        "R3HDM2",
+        "ATG7",
+        "EHBP1",
+        "ATRX",
+        "ZMYND8",
+        "ACOT9"
+      ],
+      "top_lfc_up": [
+        [
+          "PLEC",
+          0.2418
+        ],
+        [
+          "SMAD3",
+          0.2317
+        ],
+        [
+          "MYH9",
+          0.2184
+        ],
+        [
+          "PFKFB3",
+          0.2091
+        ],
+        [
+          "TRIO",
+          0.2086
+        ],
+        [
+          "CRIM1",
+          0.2023
+        ],
+        [
+          "HIVEP2",
+          0.1983
+        ],
+        [
+          "FAT1",
+          0.1934
+        ],
+        [
+          "FAM107B",
+          0.1926
+        ],
+        [
+          "ADAM17",
+          0.1811
+        ],
+        [
+          "MYOF",
+          0.1798
+        ],
+        [
+          "EEF1A1",
+          0.1791
+        ],
+        [
+          "ELL2",
+          0.1753
+        ],
+        [
+          "TM4SF1",
+          0.1729
+        ],
+        [
+          "SHB",
+          0.1727
+        ],
+        [
+          "TGFBI",
+          0.1653
+        ],
+        [
+          "NACA",
+          0.1653
+        ],
+        [
+          "EIF4B",
+          0.1578
+        ],
+        [
+          "PPP1R15A",
+          0.1442
+        ],
+        [
+          "MET",
+          0.1415
+        ],
+        [
+          "HSP90AB1",
+          0.1387
+        ],
+        [
+          "SAMD4A",
+          0.1379
+        ],
+        [
+          "EEF2",
+          0.1292
+        ],
+        [
+          "GPI",
+          0.1248
+        ],
+        [
+          "NCL",
+          0.1238
+        ]
+      ],
+      "top_lfc_down": [
+        [
+          "MT-ATP6",
+          -0.3008
+        ],
+        [
+          "MT-ND2",
+          -0.2601
+        ],
+        [
+          "MT-CO1",
+          -0.2528
+        ],
+        [
+          "MT-ND5",
+          -0.2391
+        ],
+        [
+          "MT-CO3",
+          -0.2347
+        ],
+        [
+          "PRKCA",
+          -0.2299
+        ],
+        [
+          "ZBTB20",
+          -0.2264
+        ],
+        [
+          "ARHGAP5",
+          -0.2224
+        ],
+        [
+          "RRBP1",
+          -0.2211
+        ],
+        [
+          "TFPI",
+          -0.216
+        ],
+        [
+          "MT-CYB",
+          -0.2132
+        ],
+        [
+          "MT-ND1",
+          -0.1992
+        ],
+        [
+          "HIF1A",
+          -0.1957
+        ],
+        [
+          "SNX6",
+          -0.1709
+        ],
+        [
+          "CLASP2",
+          -0.1699
+        ],
+        [
+          "DDX17",
+          -0.16
+        ],
+        [
+          "NSMCE2",
+          -0.1564
+        ],
+        [
+          "NCOA2",
+          -0.156
+        ],
+        [
+          "SLCO1B3",
+          -0.1437
+        ],
+        [
+          "EHBP1",
+          -0.1411
+        ],
+        [
+          "PNRC1",
+          -0.1349
+        ],
+        [
+          "ATG7",
+          -0.1274
+        ],
+        [
+          "ZMYND8",
+          -0.1258
+        ],
+        [
+          "GAPDH",
+          -0.115
+        ],
+        [
+          "ATRX",
+          -0.1118
+        ]
+      ],
+      "axis_means": {
+        "MHC_I_Antigen": 0.0026,
+        "IFN_ViralMimicry": -0.00114,
+        "ICD_Adhesion": 0.01086,
+        "Checkpoint_Escape": 0.04353
+      },
+      "axis_genes": {
+        "MHC_I_Antigen": {
+          "HLA-A": 0.0086,
+          "HLA-B": 0.0,
+          "HLA-C": 0.0,
+          "B2M": 0.0577,
+          "TAP1": -0.0025,
+          "TAP2": 0.0034,
+          "TAPBP": -0.0377,
+          "PSMB8": 0.0013,
+          "PSMB9": 0.0,
+          "NLRC5": 0.0,
+          "ERAP1": 0.0,
+          "ERAP2": 0.0004
+        },
+        "IFN_ViralMimicry": {
+          "STAT1": -0.0102,
+          "IRF1": 0.0022,
+          "ISG15": 0.0,
+          "IFITM1": 0.0,
+          "IFITM3": 0.0,
+          "GBP1": -0.006,
+          "GBP2": 0.0105,
+          "MX1": -0.0113,
+          "OAS1": 0.0,
+          "CXCL9": 0.0,
+          "CXCL10": 0.0,
+          "IFI27": 0.0,
+          "IFI6": 0.0
+        },
+        "ICD_Adhesion": {
+          "CALR": 0.0472,
+          "HMGB1": 0.0,
+          "HSP90AA1": 0.0816,
+          "HSP90B1": 0.0078,
+          "HSPA5": -0.0385,
+          "ICAM1": 0.0049,
+          "FAS": 0.0,
+          "TNFRSF10B": 0.0094,
+          "MICA": 0.005,
+          "MICB": 0.0017,
+          "ULBP1": 0.0004
+        },
+        "Checkpoint_Escape": {
+          "CD274": 0.0012,
+          "CD47": -0.0007,
+          "TGFB1": 0.0,
+          "VEGFA": 0.0286,
+          "MYC": 0.0004,
+          "SMAD3": 0.2317
+        }
+      },
+      "composite_score": -0.00741
+    },
+    {
+      "name": "Bortezomib",
+      "class": "Proteasome inhibitor",
+      "role": "ER stress / unfolded protein response",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)c1cnccn1)B(O)O",
+      "conc": "0.5 uM",
+      "cell_idx": 32,
+      "cell_id": "95_002_023-lib_1890",
+      "tokens_generated": 420,
+      "elapsed_s": 81.8,
+      "n_up_residual": 103,
+      "n_down_residual": 105,
+      "top_residual_up": [
+        "FAT1",
+        "PPP1R15A",
+        "HNRNPA2B1",
+        "UBC",
+        "FOSL1",
+        "SQSTM1",
+        "JUN",
+        "HSP90AA1",
+        "GADD45B",
+        "IFRD1",
+        "HES1",
+        "NOP58",
+        "EZR",
+        "ATF3",
+        "GADD45A",
+        "SFPQ",
+        "MYC",
+        "DDX5",
+        "CSNK1A1",
+        "MAFF",
+        "HMGCS1",
+        "MAP3K8",
+        "DNAJA1",
+        "DUSP1",
+        "HNRNPU",
+        "RBMX",
+        "B2M",
+        "FOSB",
+        "FUS",
+        "TUBB4B"
+      ],
+      "top_residual_down": [
+        "NDRG1",
+        "FNDC3B",
+        "FLNB",
+        "SPTBN1",
+        "KCTD9",
+        "ANO6",
+        "AKT3",
+        "SEC31A",
+        "RASA2",
+        "ARHGAP26",
+        "SBF2",
+        "FMNL2",
+        "ZFAND6",
+        "FA2H",
+        "CAST",
+        "AHNAK",
+        "FBXL2",
+        "CA12",
+        "PLD1",
+        "PDIA5",
+        "EFNA5",
+        "IGF2BP3",
+        "TTC3",
+        "CEP95",
+        "PRELID2",
+        "AGAP1",
+        "KDM7A",
+        "ITGA2",
+        "PTBP3",
+        "CYTH1"
+      ],
+      "top_lfc_up": [
+        [
+          "PPP1R15A",
+          0.3437
+        ],
+        [
+          "HSP90AA1",
+          0.2382
+        ],
+        [
+          "HNRNPA2B1",
+          0.2331
+        ],
+        [
+          "SQSTM1",
+          0.2203
+        ],
+        [
+          "FAT1",
+          0.2066
+        ],
+        [
+          "UBC",
+          0.1933
+        ],
+        [
+          "JUN",
+          0.1835
+        ],
+        [
+          "EZR",
+          0.1724
+        ],
+        [
+          "SFPQ",
+          0.1694
+        ],
+        [
+          "GADD45B",
+          0.165
+        ],
+        [
+          "FOSL1",
+          0.1639
+        ],
+        [
+          "IFRD1",
+          0.1574
+        ],
+        [
+          "ATF3",
+          0.1528
+        ],
+        [
+          "NOP58",
+          0.1512
+        ],
+        [
+          "HNRNPU",
+          0.1506
+        ],
+        [
+          "DDX5",
+          0.1455
+        ],
+        [
+          "HES1",
+          0.1452
+        ],
+        [
+          "MYH9",
+          0.142
+        ],
+        [
+          "B2M",
+          0.1395
+        ],
+        [
+          "HSP90AB1",
+          0.1387
+        ],
+        [
+          "GADD45A",
+          0.136
+        ],
+        [
+          "CSNK1A1",
+          0.1335
+        ],
+        [
+          "MAFF",
+          0.1294
+        ],
+        [
+          "DNAJA1",
+          0.1242
+        ],
+        [
+          "NPM1",
+          0.1219
+        ]
+      ],
+      "top_lfc_down": [
+        [
+          "FNDC3B",
+          -0.3258
+        ],
+        [
+          "NDRG1",
+          -0.2974
+        ],
+        [
+          "FLNB",
+          -0.2603
+        ],
+        [
+          "SBF2",
+          -0.2348
+        ],
+        [
+          "KCTD9",
+          -0.2333
+        ],
+        [
+          "AKT3",
+          -0.2309
+        ],
+        [
+          "SEC31A",
+          -0.2278
+        ],
+        [
+          "MT-CO3",
+          -0.2026
+        ],
+        [
+          "ANO6",
+          -0.2015
+        ],
+        [
+          "FMNL2",
+          -0.2014
+        ],
+        [
+          "RASA2",
+          -0.2004
+        ],
+        [
+          "ARHGAP26",
+          -0.1926
+        ],
+        [
+          "AHNAK",
+          -0.1892
+        ],
+        [
+          "SPTBN1",
+          -0.1889
+        ],
+        [
+          "EFNA5",
+          -0.1843
+        ],
+        [
+          "CAST",
+          -0.1763
+        ],
+        [
+          "ZFAND6",
+          -0.1731
+        ],
+        [
+          "FBXL2",
+          -0.1703
+        ],
+        [
+          "MT-ND1",
+          -0.1685
+        ],
+        [
+          "AGAP1",
+          -0.163
+        ],
+        [
+          "CA12",
+          -0.1594
+        ],
+        [
+          "FA2H",
+          -0.1583
+        ],
+        [
+          "MT-ATP6",
+          -0.1499
+        ],
+        [
+          "PDIA5",
+          -0.1428
+        ],
+        [
+          "TTC3",
+          -0.1418
+        ]
+      ],
+      "axis_means": {
+        "MHC_I_Antigen": 0.00942,
+        "IFN_ViralMimicry": -0.00114,
+        "ICD_Adhesion": 0.0251,
+        "Checkpoint_Escape": 0.02993
+      },
+      "axis_genes": {
+        "MHC_I_Antigen": {
+          "HLA-A": 0.0086,
+          "HLA-B": 0.0,
+          "HLA-C": 0.0,
+          "B2M": 0.1395,
+          "TAP1": -0.0025,
+          "TAP2": 0.0034,
+          "TAPBP": -0.0377,
+          "PSMB8": 0.0013,
+          "PSMB9": 0.0,
+          "NLRC5": 0.0,
+          "ERAP1": 0.0,
+          "ERAP2": 0.0004
+        },
+        "IFN_ViralMimicry": {
+          "STAT1": -0.0102,
+          "IRF1": 0.0022,
+          "ISG15": 0.0,
+          "IFITM1": 0.0,
+          "IFITM3": 0.0,
+          "GBP1": -0.006,
+          "GBP2": 0.0105,
+          "MX1": -0.0113,
+          "OAS1": 0.0,
+          "CXCL9": 0.0,
+          "CXCL10": 0.0,
+          "IFI27": 0.0,
+          "IFI6": 0.0
+        },
+        "ICD_Adhesion": {
+          "CALR": 0.0472,
+          "HMGB1": 0.0,
+          "HSP90AA1": 0.2382,
+          "HSP90B1": 0.0078,
+          "HSPA5": -0.0385,
+          "ICAM1": 0.0049,
+          "FAS": 0.0,
+          "TNFRSF10B": 0.0094,
+          "MICA": 0.005,
+          "MICB": 0.0017,
+          "ULBP1": 0.0004
+        },
+        "Checkpoint_Escape": {
+          "CD274": 0.0012,
+          "CD47": -0.0007,
+          "TGFB1": 0.0,
+          "VEGFA": 0.0286,
+          "MYC": 0.1137,
+          "SMAD3": 0.0368
+        }
+      },
+      "composite_score": 0.02359
+    },
+    {
+      "name": "Doxorubicin",
+      "class": "Anthracycline (Topo II)",
+      "role": "Immunogenic cell death benchmark",
+      "smiles": "COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1",
+      "conc": "0.5 uM",
+      "cell_idx": 32,
+      "cell_id": "95_002_023-lib_1890",
+      "tokens_generated": 420,
+      "elapsed_s": 82.7,
+      "n_up_residual": 117,
+      "n_down_residual": 78,
+      "top_residual_up": [
+        "MDM2",
+        "SUPT6H",
+        "BTBD10",
+        "TANC1",
+        "POLH",
+        "XPC",
+        "CD82",
+        "TNFRSF10D",
+        "DDB2",
+        "FDXR",
+        "DRAM1",
+        "BBC3",
+        "TM7SF3",
+        "PPM1D",
+        "HSDL2",
+        "ASCC3",
+        "SESN1",
+        "TAF3",
+        "PCBP2",
+        "MORC4",
+        "ZNF337",
+        "AEN",
+        "EEF2",
+        "SDHA",
+        "RPL3",
+        "TNIP1",
+        "ATF3",
+        "MON2",
+        "MYH9",
+        "CERS5"
+      ],
+      "top_residual_down": [
+        "MT-CO1",
+        "MT-ND1",
+        "RAI14",
+        "MT-ND4",
+        "MT-ND5",
+        "MT-CO3",
+        "MT-CYB",
+        "MT-ND2",
+        "MAP3K20",
+        "CRK",
+        "SLC38A2",
+        "BASP1",
+        "ITGA2",
+        "MYADM",
+        "ITGB1",
+        "TFPI",
+        "ARHGAP5",
+        "CD55",
+        "DUSP16",
+        "PNRC1",
+        "PLCXD1",
+        "ZFP36L1",
+        "PTPN12",
+        "FTH1",
+        "DUSP5",
+        "HMGA1",
+        "PMEPA1",
+        "MT-ATP6",
+        "MAML3",
+        "FBXO11"
+      ],
+      "top_lfc_up": [
+        [
+          "MYH9",
+          0.2365
+        ],
+        [
+          "SUPT6H",
+          0.2329
+        ],
+        [
+          "MDM2",
+          0.2299
+        ],
+        [
+          "EEF2",
+          0.2264
+        ],
+        [
+          "RPL3",
+          0.1981
+        ],
+        [
+          "BTBD10",
+          0.1809
+        ],
+        [
+          "PCBP2",
+          0.176
+        ],
+        [
+          "XPC",
+          0.172
+        ],
+        [
+          "TNIP1",
+          0.1649
+        ],
+        [
+          "TANC1",
+          0.1617
+        ],
+        [
+          "POLH",
+          0.1614
+        ],
+        [
+          "DDB2",
+          0.1534
+        ],
+        [
+          "FDXR",
+          0.1515
+        ],
+        [
+          "TNFRSF10D",
+          0.1512
+        ],
+        [
+          "CD82",
+          0.1506
+        ],
+        [
+          "PPP1R15A",
+          0.1426
+        ],
+        [
+          "DRAM1",
+          0.142
+        ],
+        [
+          "HSDL2",
+          0.1414
+        ],
+        [
+          "BBC3",
+          0.1401
+        ],
+        [
+          "TM7SF3",
+          0.1395
+        ],
+        [
+          "PPM1D",
+          0.1388
+        ],
+        [
+          "HSP90AB1",
+          0.1387
+        ],
+        [
+          "TAF3",
+          0.1249
+        ],
+        [
+          "SESN1",
+          0.1243
+        ],
+        [
+          "NCL",
+          0.1238
+        ]
+      ],
+      "top_lfc_down": [
+        [
+          "MT-CO3",
+          -0.3569
+        ],
+        [
+          "MT-ND1",
+          -0.3418
+        ],
+        [
+          "MT-CO1",
+          -0.3295
+        ],
+        [
+          "MT-ND4",
+          -0.3071
+        ],
+        [
+          "MT-ND5",
+          -0.2615
+        ],
+        [
+          "MT-CYB",
+          -0.2393
+        ],
+        [
+          "MT-ATP6",
+          -0.2189
+        ],
+        [
+          "RAI14",
+          -0.2076
+        ],
+        [
+          "MT-ND2",
+          -0.2041
+        ],
+        [
+          "MAP3K20",
+          -0.17
+        ],
+        [
+          "SLC38A2",
+          -0.1652
+        ],
+        [
+          "CRK",
+          -0.1555
+        ],
+        [
+          "BASP1",
+          -0.149
+        ],
+        [
+          "ITGB1",
+          -0.1478
+        ],
+        [
+          "TFPI",
+          -0.1416
+        ],
+        [
+          "ITGA2",
+          -0.1393
+        ],
+        [
+          "HMGA1",
+          -0.1392
+        ],
+        [
+          "CD55",
+          -0.1356
+        ],
+        [
+          "ARHGAP5",
+          -0.1296
+        ],
+        [
+          "GAPDH",
+          -0.115
+        ],
+        [
+          "MAML3",
+          -0.1079
+        ],
+        [
+          "ZFP36L1",
+          -0.106
+        ],
+        [
+          "MYADM",
+          -0.1038
+        ],
+        [
+          "PTPN12",
+          -0.1027
+        ],
+        [
+          "PNRC1",
+          -0.0984
+        ]
+      ],
+      "axis_means": {
+        "MHC_I_Antigen": 0.0026,
+        "IFN_ViralMimicry": -0.00114,
+        "ICD_Adhesion": 0.01086,
+        "Checkpoint_Escape": 0.01105
+      },
+      "axis_genes": {
+        "MHC_I_Antigen": {
+          "HLA-A": 0.0086,
+          "HLA-B": 0.0,
+          "HLA-C": 0.0,
+          "B2M": 0.0577,
+          "TAP1": -0.0025,
+          "TAP2": 0.0034,
+          "TAPBP": -0.0377,
+          "PSMB8": 0.0013,
+          "PSMB9": 0.0,
+          "NLRC5": 0.0,
+          "ERAP1": 0.0,
+          "ERAP2": 0.0004
+        },
+        "IFN_ViralMimicry": {
+          "STAT1": -0.0102,
+          "IRF1": 0.0022,
+          "ISG15": 0.0,
+          "IFITM1": 0.0,
+          "IFITM3": 0.0,
+          "GBP1": -0.006,
+          "GBP2": 0.0105,
+          "MX1": -0.0113,
+          "OAS1": 0.0,
+          "CXCL9": 0.0,
+          "CXCL10": 0.0,
+          "IFI27": 0.0,
+          "IFI6": 0.0
+        },
+        "ICD_Adhesion": {
+          "CALR": 0.0472,
+          "HMGB1": 0.0,
+          "HSP90AA1": 0.0816,
+          "HSP90B1": 0.0078,
+          "HSPA5": -0.0385,
+          "ICAM1": 0.0049,
+          "FAS": 0.0,
+          "TNFRSF10B": 0.0094,
+          "MICA": 0.005,
+          "MICB": 0.0017,
+          "ULBP1": 0.0004
+        },
+        "Checkpoint_Escape": {
+          "CD274": 0.0012,
+          "CD47": -0.0007,
+          "TGFB1": 0.0,
+          "VEGFA": 0.0286,
+          "MYC": 0.0004,
+          "SMAD3": 0.0368
+        }
+      },
+      "composite_score": 0.00818
+    },
+    {
+      "name": "Ruxolitinib",
+      "class": "JAK1/2 inhibitor (Neg. Ctrl)",
+      "role": "Blocks JAK-STAT interferon signaling",
+      "smiles": "N#CC[C@H](C1CCCC1)n1cc(-c2ncnc3[nH]ccc23)cn1",
+      "conc": "0.5 uM",
+      "cell_idx": 32,
+      "cell_id": "95_002_023-lib_1890",
+      "tokens_generated": 420,
+      "elapsed_s": 81.6,
+      "n_up_residual": 105,
+      "n_down_residual": 103,
+      "top_residual_up": [
+        "ACTG1",
+        "RPL23",
+        "RPL37A",
+        "RPS19",
+        "RPS4X",
+        "RPS16",
+        "RPS8",
+        "RPL31",
+        "FTL",
+        "PTMA",
+        "PPP1R15A",
+        "RPS23",
+        "HNRNPU",
+        "SET",
+        "RPS13",
+        "RPLP1",
+        "TM4SF1",
+        "UGCG",
+        "HNRNPDL",
+        "RPS27A",
+        "EEF2",
+        "HSPD1",
+        "VIM",
+        "RPL7A",
+        "DDIT4",
+        "RPS3",
+        "RPL12",
+        "RPL34",
+        "ANP32A",
+        "HSP90AB1"
+      ],
+      "top_residual_down": [
+        "SBF2",
+        "VPS54",
+        "ZCCHC7",
+        "LARP4B",
+        "USP34",
+        "FNIP1",
+        "NF1",
+        "CEP95",
+        "PDIA5",
+        "PRKCA",
+        "ADK",
+        "ABTB3",
+        "ATG7",
+        "AGAP1",
+        "TMEM263",
+        "KCNMA1",
+        "NCOA2",
+        "GORASP2",
+        "TAS2R14",
+        "TPD52L2",
+        "NDEL1",
+        "PATJ",
+        "NABP1",
+        "TMEM165",
+        "DENND1A",
+        "UMAD1",
+        "ERN1",
+        "APPBP2",
+        "ZNF875",
+        "ZNF254"
+      ],
+      "top_lfc_up": [
+        [
+          "PPP1R15A",
+          0.3043
+        ],
+        [
+          "RPL23",
+          0.2515
+        ],
+        [
+          "RPL37A",
+          0.2404
+        ],
+        [
+          "HSP90AB1",
+          0.2403
+        ],
+        [
+          "EEF2",
+          0.2302
+        ],
+        [
+          "RPS19",
+          0.2194
+        ],
+        [
+          "RPS4X",
+          0.2187
+        ],
+        [
+          "SET",
+          0.2137
+        ],
+        [
+          "RPS8",
+          0.2107
+        ],
+        [
+          "FTL",
+          0.1998
+        ],
+        [
+          "HNRNPU",
+          0.1993
+        ],
+        [
+          "RPS3",
+          0.1939
+        ],
+        [
+          "NPM1",
+          0.1896
+        ],
+        [
+          "NCL",
+          0.182
+        ],
+        [
+          "RPS16",
+          0.1709
+        ],
+        [
+          "RPL31",
+          0.1685
+        ],
+        [
+          "HNRNPDL",
+          0.1612
+        ],
+        [
+          "ACTG1",
+          0.1578
+        ],
+        [
+          "HSPD1",
+          0.1488
+        ],
+        [
+          "RPS12",
+          0.1484
+        ],
+        [
+          "RPLP1",
+          0.1458
+        ],
+        [
+          "DDIT4",
+          0.1452
+        ],
+        [
+          "PTMA",
+          0.1435
+        ],
+        [
+          "MYH9",
+          0.142
+        ],
+        [
+          "RPS27A",
+          0.1403
+        ]
+      ],
+      "top_lfc_down": [
+        [
+          "SBF2",
+          -0.277
+        ],
+        [
+          "MT-CO3",
+          -0.2612
+        ],
+        [
+          "ZCCHC7",
+          -0.2564
+        ],
+        [
+          "USP34",
+          -0.2457
+        ],
+        [
+          "NF1",
+          -0.2436
+        ],
+        [
+          "LARP4B",
+          -0.2267
+        ],
+        [
+          "PRKCA",
+          -0.2238
+        ],
+        [
+          "AGAP1",
+          -0.2163
+        ],
+        [
+          "MT-ND1",
+          -0.2151
+        ],
+        [
+          "VPS54",
+          -0.215
+        ],
+        [
+          "ADK",
+          -0.2031
+        ],
+        [
+          "FNIP1",
+          -0.197
+        ],
+        [
+          "PDIA5",
+          -0.1867
+        ],
+        [
+          "CEP95",
+          -0.1851
+        ],
+        [
+          "TMEM263",
+          -0.1776
+        ],
+        [
+          "TAS2R14",
+          -0.1673
+        ],
+        [
+          "ATG7",
+          -0.1606
+        ],
+        [
+          "ABTB3",
+          -0.1548
+        ],
+        [
+          "GORASP2",
+          -0.1501
+        ],
+        [
+          "MT-ATP6",
+          -0.1499
+        ],
+        [
+          "DENND1A",
+          -0.1443
+        ],
+        [
+          "NCOA2",
+          -0.1393
+        ],
+        [
+          "BIRC6",
+          -0.1344
+        ],
+        [
+          "PATJ",
+          -0.1314
+        ],
+        [
+          "GNB1",
+          -0.1299
+        ]
+      ],
+      "axis_means": {
+        "MHC_I_Antigen": 0.0026,
+        "IFN_ViralMimicry": -0.00114,
+        "ICD_Adhesion": 0.01086,
+        "Checkpoint_Escape": 0.01105
+      },
+      "axis_genes": {
+        "MHC_I_Antigen": {
+          "HLA-A": 0.0086,
+          "HLA-B": 0.0,
+          "HLA-C": 0.0,
+          "B2M": 0.0577,
+          "TAP1": -0.0025,
+          "TAP2": 0.0034,
+          "TAPBP": -0.0377,
+          "PSMB8": 0.0013,
+          "PSMB9": 0.0,
+          "NLRC5": 0.0,
+          "ERAP1": 0.0,
+          "ERAP2": 0.0004
+        },
+        "IFN_ViralMimicry": {
+          "STAT1": -0.0102,
+          "IRF1": 0.0022,
+          "ISG15": 0.0,
+          "IFITM1": 0.0,
+          "IFITM3": 0.0,
+          "GBP1": -0.006,
+          "GBP2": 0.0105,
+          "MX1": -0.0113,
+          "OAS1": 0.0,
+          "CXCL9": 0.0,
+          "CXCL10": 0.0,
+          "IFI27": 0.0,
+          "IFI6": 0.0
+        },
+        "ICD_Adhesion": {
+          "CALR": 0.0472,
+          "HMGB1": 0.0,
+          "HSP90AA1": 0.0816,
+          "HSP90B1": 0.0078,
+          "HSPA5": -0.0385,
+          "ICAM1": 0.0049,
+          "FAS": 0.0,
+          "TNFRSF10B": 0.0094,
+          "MICA": 0.005,
+          "MICB": 0.0017,
+          "ULBP1": 0.0004
+        },
+        "Checkpoint_Escape": {
+          "CD274": 0.0012,
+          "CD47": -0.0007,
+          "TGFB1": 0.0,
+          "VEGFA": 0.0286,
+          "MYC": 0.0004,
+          "SMAD3": 0.0368
+        }
+      },
+      "composite_score": 0.00818
+    }
+  ]
+}

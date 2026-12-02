@@ -1,0 +1,185 @@
+{
+  "summary": {
+    "token": "MjAyNjEyMDEyMjI1NDBfMjQ0Njk%3D",
+    "projection": false,
+    "interactors": false,
+    "type": "OVERREPRESENTATION",
+    "sampleName": "",
+    "text": true,
+    "includeDisease": true
+  },
+  "expression": {
+    "columnNames": []
+  },
+  "identifiersNotFound": 3,
+  "pathwaysFound": 2,
+  "pathways": [
+    {
+      "stId": "R-HSA-381183",
+      "dbId": 381183,
+      "name": "ATF6 (ATF6-alpha) activates chaperone genes",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 15,
+        "found": 6,
+        "ratio": 0.0009216589861751152,
+        "pValue": 1.8965431558548573e-08,
+        "fdr": 9.425819484598641e-06,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 5,
+        "found": 3,
+        "ratio": 0.00030923371884470285
+      },
+      "inDisease": false
+    },
+    {
+      "stId": "R-HSA-381033",
+      "dbId": 381033,
+      "name": "ATF6 (ATF6-alpha) activates chaperones",
+      "species": {
+        "dbId": 48887,
+        "taxId": "9606",
+        "name": "Homo sapiens"
+      },
+      "llp": true,
+      "entities": {
+        "resource": "TOTAL",
+        "total": 17,
+        "found": 6,
+        "ratio": 0.001044546850998464,
+        "pValue": 3.948570481693281e-08,
+        "fdr": 9.792454794599337e-06,
+        "exp": []
+      },
+      "reactions": {
+        "resource": "TOTAL",
+        "total": 10,
+        "found": 4,
+        "ratio": 0.0006184674376894057
+      },
+      "inDisease": false
+    }
+  ],
+  "resourceSummary": [
+    {
+      "resource": "TOTAL",
+      "pathways": 1820,
+      "filtered": 1820
+    },
+    {
+      "resource": "UNIPROT",
+      "pathways": 1817,
+      "filtered": 1817
+    },
+    {
+      "resource": "ENSEMBL",
+      "pathways": 13,
+      "filtered": 13
+    }
+  ],
+  "speciesSummary": [
+    {
+      "dbId": 48887,
+      "taxId": "9606",
+      "name": "Homo sapiens",
+      "pathways": 488,
+      "filtered": 488
+    },
+    {
+      "dbId": 48892,
+      "taxId": "10090",
+      "name": "Mus musculus",
+      "pathways": 289,
+      "filtered": 289
+    },
+    {
+      "dbId": 48895,
+      "taxId": "10116",
+      "name": "Rattus norvegicus",
+      "pathways": 231,
+      "filtered": 231
+    },
+    {
+      "dbId": 48898,
+      "taxId": "9913",
+      "name": "Bos taurus",
+      "pathways": 197,
+      "filtered": 197
+    },
+    {
+      "dbId": 49646,
+      "taxId": "9615",
+      "name": "Canis familiaris",
+      "pathways": 148,
+      "filtered": 148
+    },
+    {
+      "dbId": 49591,
+      "taxId": "9031",
+      "name": "Gallus gallus",
+      "pathways": 110,
+      "filtered": 110
+    },
+    {
+      "dbId": 205621,
+      "taxId": "8364",
+      "name": "Xenopus tropicalis",
+      "pathways": 106,
+      "filtered": 106
+    },
+    {
+      "dbId": 49633,
+      "taxId": "9823",
+      "name": "Sus scrofa",
+      "pathways": 94,
+      "filtered": 94
+    },
+    {
+      "dbId": 68323,
+      "taxId": "7955",
+      "name": "Danio rerio",
+      "pathways": 73,
+      "filtered": 73
+    },
+    {
+      "dbId": 56210,
+      "taxId": "7227",
+      "name": "Drosophila melanogaster",
+      "pathways": 24,
+      "filtered": 24
+    },
+    {
+      "dbId": 68324,
+      "taxId": "4896",
+      "name": "Schizosaccharomyces pombe",
+      "pathways": 22,
+      "filtered": 22
+    },
+    {
+      "dbId": 170941,
+      "taxId": "44689",
+      "name": "Dictyostelium discoideum",
+      "pathways": 22,
+      "filtered": 22
+    },
+    {
+      "dbId": 68322,
+      "taxId": "4932",
+      "name": "Saccharomyces cerevisiae",
+      "pathways": 16,
+      "filtered": 16
+    }
+  ],
+  "warnings": [
+    "Missing header. Using a default one."
+  ]
+}

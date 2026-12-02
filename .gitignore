@@ -1,0 +1,14 @@
+.venv/
+venv/
+.hf_cache/
+.offload/
+__pycache__/
+*.py[cod]
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.cif.gz
+controls_sample.json
+.DS_Store
+Thumbs.db
