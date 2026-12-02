@@ -1,6 +1,7 @@
 # CellGemma on 8 GB Consumer GPUs + Open Cancer Immunotherapy Screen
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24736448.svg)](https://doi.org/10.5281/zenodo.24736448)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tinhnhatpham/cellgemma-8gb-immunotherapy/blob/main/notebooks/colab_native_bf16_verify.ipynb)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Model](https://img.shields.io/badge/Model-google%2Fcellgemma--e4b-orange)](https://huggingface.co/google/cellgemma-e4b)
 [![Hardware](https://img.shields.io/badge/Tested_GPU-RTX_2080_8GB_VRAM-green)](#running-cellgemma-on-8-gb-vram)
@@ -149,6 +150,8 @@ cellgemma-8gb-immunotherapy/
 ├── requirements.txt
 ├── LICENSE                           # Apache 2.0
 ├── HUGGINGFACE_COMMUNITY_POST.md     # Ready-to-share summary for google/cellgemma-e4b discussions
+├── notebooks/
+│   └── colab_native_bf16_verify.ipynb # 1-click Colab L4/A100 native 16-bit BF16 verification & 4-bit benchmark
 ├── scripts/
 │   ├── run_exp1_screen.py            # Experiment 1: 8-drug mechanism screen
 │   ├── run_exp2_combo.py             # Experiment 2: 3-cell Panobinostat + Trametinib combo study
