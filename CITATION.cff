@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this 8 GB CellGemma loader or open perturbation dataset in your research, please cite it as below."
+title: "CellGemma on 8 GB Consumer GPUs + Open Cancer Immunotherapy Perturbation Screen"
+version: 1.1.1
+date-released: 2026-12-01
+license: Apache-2.0
+repository-code: "https://github.com/tinhnhatpham/cellgemma-8gb-immunotherapy"
+url: "https://github.com/tinhnhatpham/cellgemma-8gb-immunotherapy"
+authors:
+  - family-names: "Pham"
+    given-names: "Tinh Nhat"
+    alias: "tinhnhatpham"
+keywords:
+  - CellGemma
+  - Gemma 4
+  - single-cell transcriptomics
+  - perturbation prediction
+  - cancer immunotherapy
+  - Panobinostat
+  - 4-bit quantization
+  - low-VRAM inference
+abstract: >-
+  Open-source zero-mmap streaming 4-bit NF4 loader with bit-exact FileSeek Per-Layer
+  Embeddings enabling Google DeepMind's google/cellgemma-e4b to run on 8 GB consumer GPUs
+  (3.50 GB base / 5.60 GB peak VRAM), accompanied by a reproducible 55-prediction cancer
+  immunotherapy virtual drug screen across immune-cold Tahoe-100M tumor cells (including
+  n=10 paired Panobinostat vs Ruxolitinib statistical validation, combinatorial epistasis,
+  IFN-gamma priming, and 100x dose-response / Vorinostat potency analysis).
